@@ -1,26 +1,17 @@
 # 🎬 NOW FILMING IN LONDON — DAILY CALL SHEET
-**DAY:** MON 07 DEC 2026 · **UNITS ON THE BOARD:** 17 · **SHOOTING NOW:** 11
+**DAY:** TUE 08 DEC 2026 · **UNITS ON THE BOARD:** 16 · **SHOOTING NOW:** 10
 
 Morning, Richard. Coffee's on the catering truck. Here's what moved overnight.
 
-## 🆕 NEW ON THE CALL SHEET (2)
-- **UNIDENTIFIED – New York/US-themed street shoot, Clipstone St & New Cavendish St, Fitzrovia** (UNKNOWN) — Clipstone Street (outside The Lucky Pig), Fitzrovia · confidence LOW
-- **UNIDENTIFIED – street set-up on Tabernacle Street, Shoreditch** (UNKNOWN) — Tabernacle Street, Shoreditch · confidence LOW
+## 🔁 SCHEDULE CHANGES (2)
+- **MobLand (Series 3)** — new location: Clipstone Street (outside The Lucky Pig), Fitzrovia (2026-12-07); New Cavendish Street (University of Westminster to Hanson St) (2026-12-06); new signage: RAVEN PEAK (residents' letter); +11 spotter photo(s); +5 source(s)
+- **The Batman Part II** — +1 source(s)
 
-## 🔁 SCHEDULE CHANGES (6)
-- **C.L.A.Y.** — +1 source(s)
-- **Naughty** — +1 source(s)
-- **Disney+/FX drama at The Queens (Mosquito or Far Cry?)** — +1 source(s)
-- **The Batman Part II** — new location: Canary Wharf – return visit (estate streets) (2026-12-06); +3 spotter photo(s); +5 source(s)
-- **The Lords' Day** — +1 source(s)
-- **Harry Potter (HBO series, Season 2)** — +1 source(s)
+## 🏁 THAT'S A WRAP / DROPPED (1)
+- ~~UNIDENTIFIED – New York/US-themed street shoot, Clipstone St & New Cavendish St, Fitzrovia~~
 
 ## 🟨 LAMPPOST ARROW OF THE DAY
-`LOC (no code)` (location arrow) at Plumbers Row, Whitechapel, 2026-12-02, for MobLand (Series 3).
-
-## 📋 ON THE SCHEDULE (TODAY/TOMORROW)
-- 2026-12-07: **UNIDENTIFIED – New York/US-themed street shoot, Clipstone St & New Cavendish St, Fitzrovia** at Clipstone Street (outside The Lucky Pig), Fitzrovia · est. 08:00–18:00
-- 2026-12-07: **UNIDENTIFIED – New York/US-themed street shoot, Clipstone St & New Cavendish St, Fitzrovia** at New Cavendish Street (University of Westminster to Hanson St) · est. 08:00–18:00
+`RAVEN PEAK (residents' letter)` (letter, not a sign) at Clipstone St, Fitzrovia, 2026-12-07, for MobLand (Series 3).
 
 **Map:** https://dedomenici.github.io/now-filming-in-london/ · **Plan a day:** https://dedomenici.github.io/now-filming-in-london/?plan=1
 
