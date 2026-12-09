@@ -1,7 +1,7 @@
 {
   "app": "Now Filming in London",
-  "last_updated": "2026-12-07T08:10:30Z",
-  "previous_update": "2026-12-04T08:09:03Z",
+  "last_updated": "2026-12-08T08:09:41Z",
+  "previous_update": "2026-12-07T08:10:30Z",
   "notes": "Only real, sourced sightings. 'approx' pins are placed at the nearest named place when the exact street wasn't published. Confidence: high = trade/official or multiple dated sources; medium = single press source or strong signage match; low = unidentified spotter report.",
   "sources_checked": [
     {
@@ -30,119 +30,6 @@
     }
   ],
   "shoots": [
-    {
-      "id": "unknown-fitzrovia-us-theme",
-      "title": "UNIDENTIFIED – New York/US-themed street shoot, Clipstone St & New Cavendish St, Fitzrovia",
-      "working_title": null,
-      "codenames": [],
-      "company": "unknown",
-      "type": "unknown",
-      "status": "filming",
-      "confidence": "low",
-      "cast": [],
-      "crew": [],
-      "summary": "On Sun 6 Dec, US Mail and US Postal Service boxes were dressed on the pavement around Clipstone Street, with generators and unit trucks parked up. A resident said the shoot is on Mon 7 Dec; according to the residents' letter it includes a fireball and is a 'US film at Christmas'. Parking suspension notices give 'Filming' as the reason: Clipstone St (1 bay outside The Lucky Pig, 6–7 Dec) and New Cavendish St (10 bays outside the University of Westminster to Hanson St, 7 Dec). One commenter guessed Batman 2 (unverified).",
-      "cast_note": "Unknown. A residents' letter (quoted by a resident) calls it a 'US film at Christmas'. One commenter guessed The Batman Part II. Both unverified.",
-      "dates": {
-        "first_seen": "2026-12-06",
-        "last_seen": "2026-12-06",
-        "expected": [
-          "2026-12-07"
-        ]
-      },
-      "locations": [
-        {
-          "name": "Clipstone Street (outside The Lucky Pig), Fitzrovia",
-          "borough": "Westminster",
-          "lat": 51.52096,
-          "lng": -0.14203,
-          "kind": "set",
-          "date": "2026-12-06",
-          "schedule_dates": [
-            "2026-12-07"
-          ],
-          "approx": true,
-          "note": "US-style mailboxes dressed on the pavement; generators nearby. Parking suspended 6–7 Dec for filming. A resident says the shoot is on Mon 7 Dec and the letter mentions a fireball."
-        },
-        {
-          "name": "New Cavendish Street (University of Westminster to Hanson St)",
-          "borough": "Westminster",
-          "lat": 51.52091,
-          "lng": -0.14007,
-          "kind": "unit_base",
-          "date": "2026-12-06",
-          "schedule_dates": [
-            "2026-12-07"
-          ],
-          "approx": true,
-          "note": "Parking notice: 10 pay-to-park spaces suspended for filming on 7 Dec, from outside the University of Westminster (from the disabled bays) to the junction with Hanson St. Probably technical vehicles."
-        }
-      ],
-      "signage": [],
-      "parking_notes": "Westminster parking suspensions, reason 'Filming': Clipstone St, 1 resident bay outside The Lucky Pig, 6–7 Dec; New Cavendish St, 10 spaces, 7 Dec (time printed roughly 08:00–23:59).",
-      "typical_hours": {
-        "start": "08:00",
-        "end": "18:00",
-        "basis": "estimate",
-        "note": "Typical London location day: crew call ~07:00, shooting ~08:00–18:00. Unit bases are busiest early morning."
-      },
-      "references": [
-        {
-          "title": "Something filming in Fitzrovia with a NY/US theme",
-          "publisher": "r/whatsfilminginlondon",
-          "date": "2026-12-06",
-          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/"
-        },
-        {
-          "title": "Comment from a resident: 'They are filming tomorrow. Contains a fireball… US film at Christmas' (u/alex95)",
-          "publisher": "r/whatsfilminginlondon",
-          "date": "2026-12-06",
-          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/19tqd0x1k2xqd/"
-        }
-      ],
-      "images": [
-        {
-          "thumb": "https://preview.redd.it/8zsdy57o006i1.jpeg?width=640&crop=smart&auto=webp&s=3d9691211e6c09497d3a726c68447a5fa5725652",
-          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/",
-          "credit": "u/nicksterv on r/whatsfilminginlondon",
-          "platform": "reddit",
-          "date": "2026-12-06",
-          "caption": "Unit truck on the street at night"
-        },
-        {
-          "thumb": "https://preview.redd.it/1q46657o006i1.jpeg?width=640&crop=smart&auto=webp&s=b1de870bdcbdde12f4bb77bfdef60dd3fbf75fe6",
-          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/",
-          "credit": "u/nicksterv on r/whatsfilminginlondon",
-          "platform": "reddit",
-          "date": "2026-12-06",
-          "caption": "US Mail and US Postal Service boxes dressed on the pavement"
-        },
-        {
-          "thumb": "https://preview.redd.it/zf3u857o006i1.jpeg?width=640&crop=smart&auto=webp&s=18c2a69819090045023ecd13065793fe93bc6242",
-          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/",
-          "credit": "u/nicksterv on r/whatsfilminginlondon",
-          "platform": "reddit",
-          "date": "2026-12-06",
-          "caption": "Parking suspension notice, Clipstone St, 6–7 Dec, reason: filming"
-        },
-        {
-          "thumb": "https://preview.redd.it/wg3p867o006i1.jpeg?width=640&crop=smart&auto=webp&s=9b317b4001049abd000cad69a7cc41c6284d8f77",
-          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/",
-          "credit": "u/nicksterv on r/whatsfilminginlondon",
-          "platform": "reddit",
-          "date": "2026-12-06",
-          "caption": "Unit vehicle parked up"
-        },
-        {
-          "thumb": "https://preview.redd.it/7tgki47o006i1.jpeg?width=640&crop=smart&auto=webp&s=6c8708b2bb538e9af4815c59db916a35d535d786",
-          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/",
-          "credit": "u/nicksterv on r/whatsfilminginlondon",
-          "platform": "reddit",
-          "date": "2026-12-06",
-          "caption": "Parking suspension notice, New Cavendish St, 7 Dec, reason: filming"
-        }
-      ]
-    },
     {
       "id": "unknown-tabernacle-street",
       "title": "UNIDENTIFIED – street set-up on Tabernacle Street, Shoreditch",
@@ -1196,15 +1083,42 @@
           "source_url": "https://www.thenews.com.pk/latest/1425370-stanley-tucci-to-take-the-big-screen-with-mobland"
         }
       ],
-      "summary": "Series 3 started shooting in London around 20 Nov. Tom Hardy was photographed on set in London on Tue 24 Nov (TMZ/Page Six; street not given). On 26 Nov a big production with a chase scene was set up around Chapel Market, Angel; several Reddit commenters identified it as MobLand and said they saw Tom Hardy there, one spotted Paddy Considine (Kevin Harrigan) and another saw a sign reading 'Raven Peak'. The News (citing The Sun) reports Stanley Tucci and Zlatan Ibrahimovic have joined Series 3. Since then: filming at the old Whitechapel Bell Foundry on Plumbers Row (28 Nov–3 Dec, per Reddit spotters) and on Newington Green on 30 Nov (X). Film London says it's filming in London throughout December.",
+      "summary": "Series 3 started shooting in London around 20 Nov. Tom Hardy was photographed on set in London on Tue 24 Nov (TMZ/Page Six; street not given). On 26 Nov a big production with a chase scene was set up around Chapel Market, Angel; several Reddit commenters identified it as MobLand and said they saw Tom Hardy there, one spotted Paddy Considine (Kevin Harrigan) and another saw a sign reading 'Raven Peak'. The News (citing The Sun) reports Stanley Tucci and Zlatan Ibrahimovic have joined Series 3. Since then: filming at the old Whitechapel Bell Foundry on Plumbers Row (28 Nov–3 Dec, per Reddit spotters) and on Newington Green on 30 Nov (X). Film London says it's filming in London throughout December. On Mon 7 Dec the unit dressed Clipstone St in Fitzrovia as a snowy Boston street at Christmas, with Boston fire trucks and police cars. The residents' letter named Raven Peak Productions and warned of a fireball and drones.",
       "dates": {
         "first_seen": "2026-11-20",
-        "last_seen": "2026-12-03",
+        "last_seen": "2026-12-07",
         "expected": [
           "ongoing"
         ]
       },
       "locations": [
+        {
+          "name": "Clipstone Street (outside The Lucky Pig), Fitzrovia",
+          "borough": "Westminster",
+          "lat": 51.52096,
+          "lng": -0.14203,
+          "kind": "set",
+          "date": "2026-12-07",
+          "schedule_dates": [
+            "2026-12-07"
+          ],
+          "approx": true,
+          "note": "Dressed as a snowy US (Boston) street at Christmas: US mailboxes, Boston fire trucks and police cars. The residents' letter named Raven Peak Productions (MobLand S3's working title) and warned of an explosion/fireball and drones. Shot on Mon 7 Dec into the evening. Parking suspended 6–7 Dec.",
+          "night": true
+        },
+        {
+          "name": "New Cavendish Street (University of Westminster to Hanson St)",
+          "borough": "Westminster",
+          "lat": 51.52091,
+          "lng": -0.14007,
+          "kind": "unit_base",
+          "date": "2026-12-06",
+          "schedule_dates": [
+            "2026-12-07"
+          ],
+          "approx": true,
+          "note": "Parking notice: 10 pay-to-park spaces suspended for filming on 7 Dec, from outside the University of Westminster (from the disabled bays) to the junction with Hanson St. Probably technical vehicles."
+        },
         {
           "name": "Whitechapel Bell Foundry, Plumbers Row",
           "borough": "Tower Hamlets",
@@ -1264,6 +1178,14 @@
           "date": "2026-12-02",
           "source": "Reddit comment (u/bristol_filming)",
           "source_url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1y81iwt/whitechapel/19td1puo1icn7/"
+        },
+        {
+          "text": "RAVEN PEAK (residents' letter)",
+          "colour": "letter, not a sign",
+          "where": "Clipstone St, Fitzrovia",
+          "date": "2026-12-07",
+          "source": "Reddit comment (u/alex95)",
+          "source_url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yezcxy/filming_on_clipstone_st_london/19trb8wws8p50/"
         }
       ],
       "parking_notes": "",
@@ -1321,6 +1243,36 @@
           "publisher": "Variety",
           "date": "2026-12-03",
           "url": "https://variety.com/2026/tv/news/stanley-tucci-mobland-season-3-1236964107/"
+        },
+        {
+          "title": "Something filming in Fitzrovia with a NY/US theme",
+          "publisher": "r/whatsfilminginlondon",
+          "date": "2026-12-06",
+          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/"
+        },
+        {
+          "title": "Comment from a resident: 'They are filming tomorrow. Contains a fireball… US film at Christmas' (u/alex95)",
+          "publisher": "r/whatsfilminginlondon",
+          "date": "2026-12-06",
+          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/19tqd0x1k2xqd/"
+        },
+        {
+          "title": "Filming on Clipstone St, London",
+          "publisher": "r/whatsfilminginlondon",
+          "date": "2026-12-07",
+          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yezcxy/filming_on_clipstone_st_london/"
+        },
+        {
+          "title": "Residents' letter: US show set at Christmas, Raven Peak Productions, explosion/fireball and drones (u/alex95)",
+          "publisher": "r/whatsfilminginlondon",
+          "date": "2026-12-07",
+          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yezcxy/filming_on_clipstone_st_london/19trb8wws8p50/"
+        },
+        {
+          "title": "'Raven Peak is the working title for Mobland S3' (u/vexrey)",
+          "publisher": "r/whatsfilminginlondon",
+          "date": "2026-12-07",
+          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yezcxy/filming_on_clipstone_st_london/19trmytbclmit/"
         }
       ],
       "crew": [
@@ -1368,6 +1320,98 @@
           "platform": "reddit",
           "date": "2026-11-26",
           "caption": "Chapel Market set, 26 Nov (comment photo)",
+          "large": true
+        },
+        {
+          "thumb": "https://preview.redd.it/8zsdy57o006i1.jpeg?width=640&crop=smart&auto=webp&s=3d9691211e6c09497d3a726c68447a5fa5725652",
+          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/",
+          "credit": "u/nicksterv on r/whatsfilminginlondon",
+          "platform": "reddit",
+          "date": "2026-12-06",
+          "caption": "Unit truck on the street at night (Clipstone St set, MobLand S3)"
+        },
+        {
+          "thumb": "https://preview.redd.it/1q46657o006i1.jpeg?width=640&crop=smart&auto=webp&s=b1de870bdcbdde12f4bb77bfdef60dd3fbf75fe6",
+          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/",
+          "credit": "u/nicksterv on r/whatsfilminginlondon",
+          "platform": "reddit",
+          "date": "2026-12-06",
+          "caption": "US Mail and US Postal Service boxes dressed on the pavement (Clipstone St set, MobLand S3)"
+        },
+        {
+          "thumb": "https://preview.redd.it/zf3u857o006i1.jpeg?width=640&crop=smart&auto=webp&s=18c2a69819090045023ecd13065793fe93bc6242",
+          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/",
+          "credit": "u/nicksterv on r/whatsfilminginlondon",
+          "platform": "reddit",
+          "date": "2026-12-06",
+          "caption": "Parking suspension notice, Clipstone St, 6–7 Dec, reason: filming (Clipstone St set, MobLand S3)"
+        },
+        {
+          "thumb": "https://preview.redd.it/wg3p867o006i1.jpeg?width=640&crop=smart&auto=webp&s=9b317b4001049abd000cad69a7cc41c6284d8f77",
+          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/",
+          "credit": "u/nicksterv on r/whatsfilminginlondon",
+          "platform": "reddit",
+          "date": "2026-12-06",
+          "caption": "Unit vehicle parked up (Clipstone St set, MobLand S3)"
+        },
+        {
+          "thumb": "https://preview.redd.it/7tgki47o006i1.jpeg?width=640&crop=smart&auto=webp&s=6c8708b2bb538e9af4815c59db916a35d535d786",
+          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yejsab/something_filming_in_fitzrovia_with_a_nyus_theme/",
+          "credit": "u/nicksterv on r/whatsfilminginlondon",
+          "platform": "reddit",
+          "date": "2026-12-06",
+          "caption": "Parking suspension notice, New Cavendish St, 7 Dec, reason: filming (Clipstone St set, MobLand S3)"
+        },
+        {
+          "thumb": "https://preview.redd.it/axf9pxsu046i1.jpeg?width=640&crop=smart&auto=webp&s=d018de33fc72b22a7be604b5815d58677f29e473",
+          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yezcxy/filming_on_clipstone_st_london/",
+          "credit": "u/Successful_Ratio_433 on r/whatsfilminginlondon",
+          "platform": "reddit",
+          "date": "2026-12-07",
+          "caption": "Clipstone St set-up, Fitzrovia, Mon 7 Dec"
+        },
+        {
+          "thumb": "https://preview.redd.it/iyacuwsu046i1.jpeg?width=640&crop=smart&auto=webp&s=b0ea2785f38ca5b5ea78e13a58fc1727d7d4b13a",
+          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yezcxy/filming_on_clipstone_st_london/",
+          "credit": "u/Successful_Ratio_433 on r/whatsfilminginlondon",
+          "platform": "reddit",
+          "date": "2026-12-07",
+          "caption": "Clipstone St set-up, Fitzrovia, Mon 7 Dec"
+        },
+        {
+          "thumb": "https://preview.redd.it/dxdk3r6gj56i1.jpeg?width=5712&format=pjpg&auto=webp&s=c36fe2c71e7cd6ec75bc81ef9ad0468b80985ee0",
+          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yezcxy/filming_on_clipstone_st_london/19trocexmkapv/",
+          "credit": "u/Clear-Worry-3754 on r/whatsfilminginlondon",
+          "platform": "reddit",
+          "date": "2026-12-07",
+          "caption": "Clipstone St dressed for the shoot",
+          "large": true
+        },
+        {
+          "thumb": "https://preview.redd.it/8lwpjwdxw56i1.jpeg?width=3060&format=pjpg&auto=webp&s=1d5c3e3ac1f62d1e9f3a3b80314cd81981f6e75a",
+          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yezcxy/filming_on_clipstone_st_london/19trrpoph16pv/",
+          "credit": "u/antelope1987 on r/whatsfilminginlondon",
+          "platform": "reddit",
+          "date": "2026-12-07",
+          "caption": "Clipstone St set, afternoon",
+          "large": true
+        },
+        {
+          "thumb": "https://preview.redd.it/my4j94iur76i1.jpeg?width=3072&format=pjpg&auto=webp&s=395bbd57a170d8e0b810147df0bef92eb7de9377",
+          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yezcxy/filming_on_clipstone_st_london/19ts8gcxi8k01/",
+          "credit": "u/alex95 on r/whatsfilminginlondon",
+          "platform": "reddit",
+          "date": "2026-12-07",
+          "caption": "Clipstone St shoot in full swing, evening",
+          "large": true
+        },
+        {
+          "thumb": "https://preview.redd.it/7s70uv5xr76i1.jpeg?width=4080&format=pjpg&auto=webp&s=85b7bc8cd93ff120d5469f0a1f3be9eb6e9cc438",
+          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yezcxy/filming_on_clipstone_st_london/19ts8goll5tfl/",
+          "credit": "u/alex95 on r/whatsfilminginlondon",
+          "platform": "reddit",
+          "date": "2026-12-07",
+          "caption": "Clipstone St shoot, evening",
           "large": true
         }
       ]
@@ -1446,7 +1490,7 @@
           "source_url": "https://deadline.com/2026/10/robert-pattinson-says-the-batman-part-ii-is-filming-again-1237173078/"
         }
       ],
-      "summary": "Final weeks of principal photography in London (Screen: June–ongoing). On Sun 29 Nov, Canary Wharf became a snowy Gotham, with GCPD cars, a hospital sign, Gotham bus stops and a night police chase (Evening Standard; Reddit and X set videos). Earlier Gotham dressing appeared at Bank Junction and St Paul's in October. The unit returned to Canary Wharf on Fri 5 Dec (all-day set-up, 'Gotham City Greenway' wayfinding signs) and filmed there on Sat 6 Dec, including a 'Gotham General' hospital admission scene and a GCPD car in the snow (Reddit, X set videos).",
+      "summary": "Final weeks of principal photography in London (Screen: June–ongoing). On Sun 29 Nov, Canary Wharf became a snowy Gotham, with GCPD cars, a hospital sign, Gotham bus stops and a night police chase (Evening Standard; Reddit and X set videos). Earlier Gotham dressing appeared at Bank Junction and St Paul's in October. The unit returned to Canary Wharf on Fri 5 Dec (all-day set-up, 'Gotham City Greenway' wayfinding signs) and filmed there on Sat 6 Dec, including a 'Gotham General' hospital admission scene and a GCPD car in the snow (Reddit, X set videos). A spotter said the Canary Wharf night shoot finished on 6 Dec and the unit is back in the studio (unconfirmed).",
       "dates": {
         "first_seen": "2026-10-16",
         "last_seen": "2026-12-06",
@@ -1582,6 +1626,12 @@
           "publisher": "Screen Daily",
           "date": "2026-12-04",
           "url": "https://www.screendaily.com/news/2026-film-and-high-end-tv-productions-shooting-in-the-uk-and-ireland-latest-updates/5212395.article"
+        },
+        {
+          "title": "'It's not Batman, they finished last night in Canary Wharf and are back in the studio' (u/uhohmaddy)",
+          "publisher": "r/whatsfilminginlondon",
+          "date": "2026-12-07",
+          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yezcxy/filming_on_clipstone_st_london/19trblbt09j5u/"
         }
       ],
       "crew": [
