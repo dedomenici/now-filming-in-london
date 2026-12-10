@@ -1,11 +1,11 @@
 # 🎬 NOW FILMING IN LONDON — DAILY CALL SHEET
-**DAY:** WED 09 DEC 2026 · **UNITS ON THE BOARD:** 16 · **SHOOTING NOW:** 10
+**DAY:** THU 10 DEC 2026 · **UNITS ON THE BOARD:** 16 · **SHOOTING NOW:** 10
 
 Morning, Richard. Coffee's on the catering truck. Here's what moved overnight.
 
 ## 🔁 SCHEDULE CHANGES (2)
-- **MobLand (Series 3)** — look out for: Orli Shuka; +2 source(s)
-- **The Batman Part II** — +1 source(s)
+- **C.L.A.Y.** — new location: Wembley Park – New York street set (2026-12-09); +2 spotter photo(s); +1 source(s)
+- **MobLand (Series 3)** — new location: Neasden (exact street not given) (2026-12-09); +1 spotter photo(s); +1 source(s)
 
 ## 🟨 LAMPPOST ARROW OF THE DAY
 `RAVEN PEAK (residents' letter)` (letter, not a sign) at Clipstone St, Fitzrovia, 2026-12-07, for MobLand (Series 3).

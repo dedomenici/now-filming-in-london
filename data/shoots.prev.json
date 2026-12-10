@@ -1,12 +1,12 @@
 {
   "app": "Now Filming in London",
-  "last_updated": "2026-12-08T08:09:41Z",
-  "previous_update": "2026-12-07T08:10:30Z",
+  "last_updated": "2026-12-09T08:09:04Z",
+  "previous_update": "2026-12-08T08:09:41Z",
   "notes": "Only real, sourced sightings. 'approx' pins are placed at the nearest named place when the exact street wasn't published. Confidence: high = trade/official or multiple dated sources; medium = single press source or strong signage match; low = unidentified spotter report.",
   "sources_checked": [
     {
       "name": "Reddit r/whatsfilminginlondon (.json via fetch)",
-      "status": "worked"
+      "status": "worked; no new posts since 7 Dec, no new comments"
     },
     {
       "name": "Reddit r/london, r/LondonSocialClub, r/CasualUK search",
@@ -14,19 +14,19 @@
     },
     {
       "name": "X public search",
-      "status": "worked; Batman Canary Wharf return 5–6 Dec (fan-account media not reused)"
+      "status": "worked; mostly noise, no new dated located sightings"
     },
     {
       "name": "Facebook groups",
       "status": "login wall, skipped"
     },
     {
-      "name": "Local news (Fitzrovia News, Camden New Journal)",
-      "status": "checked; nothing new"
+      "name": "Local news (Evening Standard, borough notices)",
+      "status": "worked; Standard 7 Dec on Batman Canary Wharf hospital scene"
     },
     {
-      "name": "Trade (Screen Daily list 4 Dec, Film London December, Deadline/Variety)",
-      "status": "worked"
+      "name": "Trade (Deadline, Film London December)",
+      "status": "worked; MobLand S3 adds Orli Shuka (Deadline 8 Dec)"
     }
   ],
   "shoots": [
@@ -1072,15 +1072,21 @@
         },
         {
           "name": "Stanley Tucci",
-          "role": "villain (reported)",
-          "status": "reported",
-          "source_url": "https://variety.com/2026/tv/news/stanley-tucci-mobland-season-3-1236964107/"
+          "role": "Hans Klimt (villain)",
+          "status": "confirmed",
+          "source_url": "https://deadline.com/2026/12/mobland-casts-gangs-of-london-orli-shuka-1237243971/"
         },
         {
           "name": "Zlatan Ibrahimovic",
           "role": "henchman",
           "status": "reported",
           "source_url": "https://www.thenews.com.pk/latest/1425370-stanley-tucci-to-take-the-big-screen-with-mobland"
+        },
+        {
+          "name": "Orli Shuka",
+          "role": "Hans Klimt's right-hand man (recurring)",
+          "status": "confirmed",
+          "source_url": "https://deadline.com/2026/12/mobland-casts-gangs-of-london-orli-shuka-1237243971/"
         }
       ],
       "summary": "Series 3 started shooting in London around 20 Nov. Tom Hardy was photographed on set in London on Tue 24 Nov (TMZ/Page Six; street not given). On 26 Nov a big production with a chase scene was set up around Chapel Market, Angel; several Reddit commenters identified it as MobLand and said they saw Tom Hardy there, one spotted Paddy Considine (Kevin Harrigan) and another saw a sign reading 'Raven Peak'. The News (citing The Sun) reports Stanley Tucci and Zlatan Ibrahimovic have joined Series 3. Since then: filming at the old Whitechapel Bell Foundry on Plumbers Row (28 Nov–3 Dec, per Reddit spotters) and on Newington Green on 30 Nov (X). Film London says it's filming in London throughout December. On Mon 7 Dec the unit dressed Clipstone St in Fitzrovia as a snowy Boston street at Christmas, with Boston fire trucks and police cars. The residents' letter named Raven Peak Productions and warned of a fireball and drones.",
@@ -1273,6 +1279,18 @@
           "publisher": "r/whatsfilminginlondon",
           "date": "2026-12-07",
           "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yezcxy/filming_on_clipstone_st_london/19trmytbclmit/"
+        },
+        {
+          "title": "'MobLand' Casts 'Gangs Of London' Actor Orli Shuka In Recurring Role",
+          "publisher": "Deadline",
+          "date": "2026-12-08",
+          "url": "https://deadline.com/2026/12/mobland-casts-gangs-of-london-orli-shuka-1237243971/"
+        },
+        {
+          "title": "Tom Hardy's gritty drama MobLand set to get another season 3 cast addition with Gangs of London star",
+          "publisher": "Digital Spy",
+          "date": "2026-12-08",
+          "url": "https://www.digitalspy.com/tv/a74638541/tom-hardys-gritty-drama-mobland-set-to-get-another-season-3-cast-addition-with-gangs-of-london-star/"
         }
       ],
       "crew": [
@@ -1632,6 +1650,12 @@
           "publisher": "r/whatsfilminginlondon",
           "date": "2026-12-07",
           "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yezcxy/filming_on_clipstone_st_london/19trblbt09j5u/"
+        },
+        {
+          "title": "The Batman Part II films Gotham General Hospital scene in Canary Wharf",
+          "publisher": "The Standard",
+          "date": "2026-12-07",
+          "url": "https://www.standard.co.uk/news/london/the-batman-part-ii-gotham-general-hospital-canary-wharf-b1307993.html"
         }
       ],
       "crew": [
