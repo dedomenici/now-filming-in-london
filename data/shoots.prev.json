@@ -1,12 +1,12 @@
 {
   "app": "Now Filming in London",
-  "last_updated": "2026-12-09T08:09:04Z",
-  "previous_update": "2026-12-08T08:09:41Z",
+  "last_updated": "2026-12-10T08:08:10Z",
+  "previous_update": "2026-12-09T08:09:04Z",
   "notes": "Only real, sourced sightings. 'approx' pins are placed at the nearest named place when the exact street wasn't published. Confidence: high = trade/official or multiple dated sources; medium = single press source or strong signage match; low = unidentified spotter report.",
   "sources_checked": [
     {
       "name": "Reddit r/whatsfilminginlondon (.json via fetch)",
-      "status": "worked; no new posts since 7 Dec, no new comments"
+      "status": "worked; new 9 Dec Wembley Park NY set (director's board said C.L.A.Y)"
     },
     {
       "name": "Reddit r/london, r/LondonSocialClub, r/CasualUK search",
@@ -14,19 +14,19 @@
     },
     {
       "name": "X public search",
-      "status": "worked; mostly noise, no new dated located sightings"
+      "status": "worked; MobLand clips from Neasden (9 Dec); DreadCentral says horror film 'Contact' (Sarah Goldberg) is filming in London, but no location yet, so it isn't added"
     },
     {
       "name": "Facebook groups",
       "status": "login wall, skipped"
     },
     {
-      "name": "Local news (Evening Standard, borough notices)",
-      "status": "worked; Standard 7 Dec on Batman Canary Wharf hospital scene"
+      "name": "Local news / parking notices",
+      "status": "searched; nothing new"
     },
     {
-      "name": "Trade (Deadline, Film London December)",
-      "status": "worked; MobLand S3 adds Orli Shuka (Deadline 8 Dec)"
+      "name": "Trade (Film London December, DreadCentral/Deadline)",
+      "status": "worked; Film London says MobLand S3 films through December and Day 1s is reported to start in December (no locations)"
     }
   ],
   "shoots": [
@@ -315,7 +315,7 @@
       "summary": "Nic Cage cyber-thriller ('Clowns Laughing At You'). Car-crash aftermath on hydraulic rigs at Union St / Great Suffolk St on 14 Nov; a SWAT raid at Lincoln's Inn on Sun 15 Nov; Cage photographed on a crash scene on 18 Nov.",
       "dates": {
         "first_seen": "2026-11-03",
-        "last_seen": "2026-11-18",
+        "last_seen": "2026-12-09",
         "expected": []
       },
       "locations": [
@@ -348,6 +348,16 @@
           "date": "2026-11-15",
           "note": "Production trucks parked around the Inn (exact base spot approximate).",
           "approx": true
+        },
+        {
+          "name": "Wembley Park – New York street set",
+          "borough": "Brent",
+          "lat": 51.5585,
+          "lng": -0.2797,
+          "kind": "set",
+          "date": "2026-12-09",
+          "approx": true,
+          "note": "New York-dressed scene with an NYPD police car on 9 Dec. A spotter said the director's board read 'C.L.A.Y'; another commenter said security called it a commercial. Exact street not given."
         }
       ],
       "signage": [
@@ -396,6 +406,12 @@
           "publisher": "Screen Daily",
           "date": "2026-12-04",
           "url": "https://www.screendaily.com/news/2026-film-and-high-end-tv-productions-shooting-in-the-uk-and-ireland-latest-updates/5212395.article"
+        },
+        {
+          "title": "New York scene filming in Wembley Park",
+          "publisher": "r/whatsfilminginlondon",
+          "date": "2026-12-09",
+          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1ygllqs/new_york_scene_filming_in_wembley_park/"
         }
       ],
       "crew": [
@@ -490,6 +506,22 @@
           "date": "2026-11-14",
           "caption": "Lights are on and lots of activity, looks like they’re about to film something",
           "large": true
+        },
+        {
+          "thumb": "https://preview.redd.it/p8j1qtss0i6i1.jpeg?width=640&crop=smart&auto=webp&s=1838f294f021dc7702c13ed091df58721b090450",
+          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1ygllqs/new_york_scene_filming_in_wembley_park/",
+          "credit": "u/ArcticBlitz919 on r/whatsfilminginlondon",
+          "platform": "reddit",
+          "date": "2026-12-09",
+          "caption": "New York street set in Wembley Park"
+        },
+        {
+          "thumb": "https://preview.redd.it/jtxw1tss0i6i1.jpeg?width=640&crop=smart&auto=webp&s=4537af4116d0814cc40646f31eefb458c5c252f3",
+          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1ygllqs/new_york_scene_filming_in_wembley_park/",
+          "credit": "u/ArcticBlitz919 on r/whatsfilminginlondon",
+          "platform": "reddit",
+          "date": "2026-12-09",
+          "caption": "NYPD car on the Wembley Park set"
         }
       ]
     },
@@ -1092,7 +1124,7 @@
       "summary": "Series 3 started shooting in London around 20 Nov. Tom Hardy was photographed on set in London on Tue 24 Nov (TMZ/Page Six; street not given). On 26 Nov a big production with a chase scene was set up around Chapel Market, Angel; several Reddit commenters identified it as MobLand and said they saw Tom Hardy there, one spotted Paddy Considine (Kevin Harrigan) and another saw a sign reading 'Raven Peak'. The News (citing The Sun) reports Stanley Tucci and Zlatan Ibrahimovic have joined Series 3. Since then: filming at the old Whitechapel Bell Foundry on Plumbers Row (28 Nov–3 Dec, per Reddit spotters) and on Newington Green on 30 Nov (X). Film London says it's filming in London throughout December. On Mon 7 Dec the unit dressed Clipstone St in Fitzrovia as a snowy Boston street at Christmas, with Boston fire trucks and police cars. The residents' letter named Raven Peak Productions and warned of a fireball and drones.",
       "dates": {
         "first_seen": "2026-11-20",
-        "last_seen": "2026-12-07",
+        "last_seen": "2026-12-09",
         "expected": [
           "ongoing"
         ]
@@ -1166,6 +1198,16 @@
             "status": "reported",
             "source_url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1y5xils/chapel_market_angel_filming_today/"
           }
+        },
+        {
+          "name": "Neasden (exact street not given)",
+          "borough": "Brent",
+          "lat": 51.5537,
+          "lng": -0.249,
+          "kind": "set",
+          "date": "2026-12-09",
+          "approx": true,
+          "note": "An X user posted two clips captioned 'MOBLAND filming in Neasden' on the evening of 9 Dec. It's a single unofficial report, and no street was named."
         }
       ],
       "signage": [
@@ -1291,6 +1333,12 @@
           "publisher": "Digital Spy",
           "date": "2026-12-08",
           "url": "https://www.digitalspy.com/tv/a74638541/tom-hardys-gritty-drama-mobland-set-to-get-another-season-3-cast-addition-with-gangs-of-london-star/"
+        },
+        {
+          "title": "MOBLAND filming in Neasden",
+          "publisher": "@jamrockfcvets on X",
+          "date": "2026-12-09",
+          "url": "https://x.com/jamrockfcvets/status/2130758837514670316"
         }
       ],
       "crew": [
@@ -1431,6 +1479,14 @@
           "date": "2026-12-07",
           "caption": "Clipstone St shoot, evening",
           "large": true
+        },
+        {
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130758726575398912/img/6Gp_rrKOmUquEq44.jpg",
+          "link": "https://x.com/jamrockfcvets/status/2130758837514670316",
+          "credit": "@jamrockfcvets on X",
+          "platform": "x",
+          "date": "2026-12-09",
+          "caption": "MobLand filming in Neasden (video still)"
         }
       ]
     },

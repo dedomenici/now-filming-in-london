@@ -1,20 +1,20 @@
 {
   "app": "Now Filming in London",
-  "last_updated": "2026-12-10T08:08:10Z",
-  "previous_update": "2026-12-09T08:09:04Z",
+  "last_updated": "2026-12-11T08:11:41Z",
+  "previous_update": "2026-12-10T08:08:10Z",
   "notes": "Only real, sourced sightings. 'approx' pins are placed at the nearest named place when the exact street wasn't published. Confidence: high = trade/official or multiple dated sources; medium = single press source or strong signage match; low = unidentified spotter report.",
   "sources_checked": [
     {
       "name": "Reddit r/whatsfilminginlondon (.json via fetch)",
-      "status": "worked; new 9 Dec Wembley Park NY set (director's board said C.L.A.Y)"
+      "status": "worked; no new posts since 9 Dec Wembley Park; later comments on that thread are jokes/replies, no new sighting"
     },
     {
-      "name": "Reddit r/london, r/LondonSocialClub, r/CasualUK search",
-      "status": "tried; fetch timed out"
+      "name": "Reddit r/london, r/LondonSocialClub, r/CasualUK",
+      "status": "search timed out; checked /new listings instead; no filming sightings"
     },
     {
       "name": "X public search",
-      "status": "worked; MobLand clips from Neasden (9 Dec); DreadCentral says horror film 'Contact' (Sarah Goldberg) is filming in London, but no location yet, so it isn't added"
+      "status": "worked; mostly noise; 9 Dec Neasden posts already on the board"
     },
     {
       "name": "Facebook groups",
@@ -22,14 +22,80 @@
     },
     {
       "name": "Local news / parking notices",
-      "status": "searched; nothing new"
+      "status": "worked; Standard/Independent/London Now: Maya Jama filmed a mystery project at Chapel Market, Angel, Wed 9 Dec afternoon"
     },
     {
-      "name": "Trade (Film London December, DreadCentral/Deadline)",
-      "status": "worked; Film London says MobLand S3 films through December and Day 1s is reported to start in December (no locations)"
+      "name": "Trade (Screen Daily 8 Dec, Film London December)",
+      "status": "worked; no new located London starts; MobLand S3 still filming through December; Day 1s still only reported to start, no locations"
     }
   ],
   "shoots": [
+    {
+      "id": "unknown-maya-jama-chapel-market",
+      "title": "UNIDENTIFIED – Maya Jama mystery project at Chapel Market, Angel",
+      "working_title": null,
+      "codenames": [],
+      "company": "unknown",
+      "type": "unknown",
+      "status": "recent",
+      "confidence": "low",
+      "cast": [
+        {
+          "name": "Maya Jama",
+          "role": null,
+          "status": "reported",
+          "source_url": "https://www.standard.co.uk/showbiz/maya-jama-filming-london-b1308421.html"
+        }
+      ],
+      "crew": [],
+      "summary": "On Wednesday 9 Dec afternoon, Maya Jama was photographed with a film crew at Chapel Market, Angel, holding a phone to her ear while her makeup was touched up. The Standard, the Independent and London Now all call it a mystery project. No production title was published, and none of the reports link it to MobLand, which filmed at Chapel Market on 26 Nov.",
+      "dates": {
+        "first_seen": "2026-12-09",
+        "last_seen": "2026-12-09",
+        "expected": []
+      },
+      "locations": [
+        {
+          "name": "Chapel Market, Angel",
+          "borough": "Islington",
+          "lat": 51.53349,
+          "lng": -0.10879,
+          "kind": "set",
+          "date": "2026-12-09",
+          "approx": true,
+          "note": "Press photos show Maya Jama with a film crew on Chapel Market on Wednesday 9 Dec afternoon. Exact spot on the market not given."
+        }
+      ],
+      "signage": [],
+      "parking_notes": "",
+      "typical_hours": {
+        "start": "08:00",
+        "end": "18:00",
+        "basis": "estimate",
+        "note": "Typical London location day: crew call ~07:00, shooting ~08:00–18:00. Unit bases are busiest early morning."
+      },
+      "references": [
+        {
+          "title": "Maya Jama spotted filming mystery project in London",
+          "publisher": "The Standard",
+          "date": "2026-12-09",
+          "url": "https://www.standard.co.uk/showbiz/maya-jama-filming-london-b1308421.html"
+        },
+        {
+          "title": "Maya Jama seen with film crew in London after signing Netflix deal",
+          "publisher": "The Independent",
+          "date": "2026-12-09",
+          "url": "https://www.independent.co.uk/bulletin/culture/maya-jama-netflix-filming-quits-love-island-b3099977.html"
+        },
+        {
+          "title": "Maya Jama seen filming at Chapel Market in Islington",
+          "publisher": "London Now",
+          "date": "2026-12-10",
+          "url": "https://www.london-now.co.uk/news/26805293.maya-jama-seen-filming-chapel-market-islington/"
+        }
+      ],
+      "images": []
+    },
     {
       "id": "unknown-tabernacle-street",
       "title": "UNIDENTIFIED – street set-up on Tabernacle Street, Shoreditch",
