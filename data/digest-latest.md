@@ -1,13 +1,18 @@
 # 🎬 NOW FILMING IN LONDON — DAILY CALL SHEET
-**DAY:** FRI 11 DEC 2026 · **UNITS ON THE BOARD:** 17 · **SHOOTING NOW:** 10
+**DAY:** MON 14 DEC 2026 · **UNITS ON THE BOARD:** 17 · **SHOOTING NOW:** 11
 
 Morning, Richard. Coffee's on the catering truck. Here's what moved overnight.
 
-## 🆕 NEW ON THE CALL SHEET (1)
-- **UNIDENTIFIED – Maya Jama mystery project at Chapel Market, Angel** (UNKNOWN) — Chapel Market, Angel · confidence LOW
+## 🆕 NEW ON THE CALL SHEET (2)
+- **In Contempt** (TV) — London (exact locations not yet published) · confidence HIGH
+- **UNIDENTIFIED – stunt cars at Red Lion Square / Conway Hall, Holborn** (UNKNOWN) — Red Lion Square / Conway Hall · confidence LOW
+
+## 🏁 THAT'S A WRAP / DROPPED (2)
+- ~~Slow Horses (Series 8)~~
+- ~~UNIDENTIFIED – big shoot at Dock Shed, Canada Water~~
 
 ## 🟨 LAMPPOST ARROW OF THE DAY
-`RAVEN PEAK (residents' letter)` (letter, not a sign) at Clipstone St, Fitzrovia, 2026-12-07, for MobLand (Series 3).
+`Top-hat symbol (no code name) on department signs` (—) at On the trucks, Red Lion Square, 2026-12-12, for UNIDENTIFIED – stunt cars at Red Lion Square / Conway Hall, Holborn.
 
 **Map:** https://dedomenici.github.io/now-filming-in-london/ · **Plan a day:** https://dedomenici.github.io/now-filming-in-london/?plan=1
 
