@@ -1,12 +1,12 @@
 {
   "app": "Now Filming in London",
-  "last_updated": "2026-12-11T08:11:41Z",
-  "previous_update": "2026-12-10T08:08:10Z",
+  "last_updated": "2026-12-14T08:06:49Z",
+  "previous_update": "2026-12-11T08:11:41Z",
   "notes": "Only real, sourced sightings. 'approx' pins are placed at the nearest named place when the exact street wasn't published. Confidence: high = trade/official or multiple dated sources; medium = single press source or strong signage match; low = unidentified spotter report.",
   "sources_checked": [
     {
       "name": "Reddit r/whatsfilminginlondon (.json via fetch)",
-      "status": "worked; no new posts since 9 Dec Wembley Park; later comments on that thread are jokes/replies, no new sighting"
+      "status": "worked; 1 new post since 11 Dec (Red Lion Square/Conway Hall, 11–12 Dec, top-hat signs)"
     },
     {
       "name": "Reddit r/london, r/LondonSocialClub, r/CasualUK",
@@ -14,7 +14,7 @@
     },
     {
       "name": "X public search",
-      "status": "worked; mostly noise; 9 Dec Neasden posts already on the board"
+      "status": "worked; noise only (security ads, trivia); no dated, located sightings"
     },
     {
       "name": "Facebook groups",
@@ -22,14 +22,192 @@
     },
     {
       "name": "Local news / parking notices",
-      "status": "worked; Standard/Independent/London Now: Maya Jama filmed a mystery project at Chapel Market, Angel, Wed 9 Dec afternoon"
+      "status": "worked; no new located filming stories over the weekend"
     },
     {
-      "name": "Trade (Screen Daily 8 Dec, Film London December)",
-      "status": "worked; no new located London starts; MobLand S3 still filming through December; Day 1s still only reported to start, no locations"
+      "name": "Trade (Hartswood/Radio Times 9 Dec, Screen Daily 8 Dec, Film London December)",
+      "status": "worked; In Contempt (ITV) confirmed filming in London, no locations; Day 1s still only reported"
     }
   ],
   "shoots": [
+    {
+      "id": "in-contempt",
+      "title": "In Contempt",
+      "working_title": null,
+      "codenames": [],
+      "company": "Hartswood Films / ITV Studios for ITV & STV",
+      "type": "tv",
+      "status": "filming",
+      "confidence": "high",
+      "cast": [
+        {
+          "name": "Jodie Whittaker",
+          "role": "Olivia, media-law barrister",
+          "status": "confirmed",
+          "source_url": "https://hartswoodfilms.co.uk/news/in-contempt-further-casting/"
+        },
+        {
+          "name": "Hadley Fraser",
+          "role": "Greg Dalman, news editor",
+          "status": "confirmed",
+          "source_url": "https://hartswoodfilms.co.uk/news/in-contempt-further-casting/"
+        },
+        {
+          "name": "Sacha Dhawan",
+          "role": null,
+          "status": "confirmed",
+          "source_url": "https://hartswoodfilms.co.uk/news/in-contempt-further-casting/"
+        },
+        {
+          "name": "Danny Webb",
+          "role": null,
+          "status": "confirmed",
+          "source_url": "https://hartswoodfilms.co.uk/news/in-contempt-further-casting/"
+        },
+        {
+          "name": "Leila Farzad",
+          "role": null,
+          "status": "confirmed",
+          "source_url": "https://hartswoodfilms.co.uk/news/in-contempt-further-casting/"
+        },
+        {
+          "name": "Robert Bathurst",
+          "role": null,
+          "status": "confirmed",
+          "source_url": "https://hartswoodfilms.co.uk/news/in-contempt-further-casting/"
+        },
+        {
+          "name": "April V Woods",
+          "role": null,
+          "status": "confirmed",
+          "source_url": "https://hartswoodfilms.co.uk/news/in-contempt-further-casting/"
+        },
+        {
+          "name": "Lucy Speed",
+          "role": null,
+          "status": "confirmed",
+          "source_url": "https://hartswoodfilms.co.uk/news/in-contempt-further-casting/"
+        }
+      ],
+      "crew": [
+        {
+          "name": "Steve Thompson",
+          "role": "Writer / EP",
+          "status": "confirmed",
+          "source_url": "https://hartswoodfilms.co.uk/news/in-contempt-further-casting/"
+        },
+        {
+          "name": "Ed Bazalgette",
+          "role": "Lead director",
+          "status": "confirmed",
+          "source_url": "https://hartswoodfilms.co.uk/news/in-contempt-further-casting/"
+        },
+        {
+          "name": "Lawrence Till",
+          "role": "Director, eps 5–6",
+          "status": "confirmed",
+          "source_url": "https://hartswoodfilms.co.uk/news/in-contempt-further-casting/"
+        }
+      ],
+      "summary": "ITV's six-part legal drama: Jodie Whittaker plays a hot-shot media-law barrister whose most demanding client is a reckless newspaper editor. Hartswood says filming has started in London. No street locations or lamppost code reported yet, so keep an eye out.",
+      "cast_note": "",
+      "dates": {
+        "first_seen": "2026-12-09",
+        "last_seen": "2026-12-09",
+        "expected": []
+      },
+      "locations": [
+        {
+          "name": "London (exact locations not yet published)",
+          "borough": "unknown",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "kind": "set",
+          "date": "2026-12-09",
+          "approx": true,
+          "note": "Pin is a placeholder at central London. Hartswood/ITV only say 'filming commenced in London'."
+        }
+      ],
+      "signage": [],
+      "parking_notes": "",
+      "typical_hours": {
+        "start": "08:00",
+        "end": "18:00",
+        "basis": "estimate",
+        "note": "Typical London location day: crew call ~07:00, shooting ~08:00–18:00. Unit bases are busiest early morning."
+      },
+      "references": [
+        {
+          "title": "In Contempt – Further Casting",
+          "publisher": "Hartswood Films",
+          "date": "2026-12-09",
+          "url": "https://hartswoodfilms.co.uk/news/in-contempt-further-casting/"
+        },
+        {
+          "title": "Sacha Dhawan reunites with Jodie Whittaker on ITV drama",
+          "publisher": "Radio Times",
+          "date": "2026-12-09",
+          "url": "https://www.radiotimes.com/tv/drama/sacha-dhawan-jodie-whittaker-reunion-in-contempt-cast-newsupdate/"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "unknown-red-lion-square",
+      "title": "UNIDENTIFIED – stunt cars at Red Lion Square / Conway Hall, Holborn",
+      "working_title": null,
+      "codenames": [],
+      "company": "unknown",
+      "type": "unknown",
+      "status": "recent",
+      "confidence": "low",
+      "cast": [],
+      "crew": [],
+      "summary": "On Fri 11 and Sat 12 Dec, a spotter saw a couple of modern stunt cars around Red Lion Square with a blocker on Conway Hall's back entrance. There was no codename, just a top-hat symbol on the department signs on the trucks. A commenter guessed Slow Horses, but it wrapped in November. Unconfirmed.",
+      "cast_note": "Unknown. A Slow Horses guess was rebutted because the show wrapped in November.",
+      "dates": {
+        "first_seen": "2026-12-11",
+        "last_seen": "2026-12-12",
+        "expected": []
+      },
+      "locations": [
+        {
+          "name": "Red Lion Square / Conway Hall",
+          "borough": "Camden",
+          "lat": 51.5193,
+          "lng": -0.1189,
+          "kind": "set",
+          "date": "2026-12-12",
+          "approx": false,
+          "note": "Stunt cars around the square; blocker on Conway Hall's back entrance. 11–12 Dec."
+        }
+      ],
+      "signage": [
+        {
+          "text": "Top-hat symbol (no code name) on department signs",
+          "colour": "—",
+          "where": "On the trucks, Red Lion Square",
+          "date": "2026-12-12",
+          "source": "Reddit"
+        }
+      ],
+      "parking_notes": "",
+      "typical_hours": {
+        "start": "08:00",
+        "end": "18:00",
+        "basis": "estimate",
+        "note": "Typical London location day: crew call ~07:00, shooting ~08:00–18:00. Unit bases are busiest early morning."
+      },
+      "references": [
+        {
+          "title": "Filming in Red Lion Square/Conway Hall yesterday and today",
+          "publisher": "r/whatsfilminginlondon",
+          "date": "2026-12-12",
+          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yj40vf/filming_in_red_lion_squareconway_hall_yesterday/"
+        }
+      ],
+      "images": []
+    },
     {
       "id": "unknown-maya-jama-chapel-market",
       "title": "UNIDENTIFIED – Maya Jama mystery project at Chapel Market, Angel",
@@ -689,189 +867,6 @@
         "note": "Typical London location day: crew call ~07:00, shooting ~08:00–18:00. Unit bases are busiest early morning."
       },
       "images": []
-    },
-    {
-      "id": "slow-horses-s8",
-      "title": "Slow Horses (Series 8)",
-      "working_title": "Piccadilly",
-      "codenames": [
-        "PIC (pic-car signs)",
-        "Piccadilly",
-        "'Embankment' (older code, per Reddit)"
-      ],
-      "company": "See-Saw Films / Apple TV",
-      "type": "tv",
-      "status": "wrapped",
-      "confidence": "medium",
-      "cast": [
-        {
-          "name": "Gary Oldman",
-          "role": null,
-          "status": "confirmed",
-          "source_url": "https://variety.com/2026/tv/global/slow-horses-more-seasons-jack-lowden-1236948628/"
-        },
-        {
-          "name": "Olivia Cooke",
-          "role": null,
-          "status": "confirmed",
-          "source_url": "https://variety.com/2026/tv/global/slow-horses-more-seasons-jack-lowden-1236948628/"
-        },
-        {
-          "name": "Jack Lowden",
-          "role": null,
-          "status": "reported",
-          "source_url": "https://www.dailymail.com/news/article-16255227/Slow-Horses-Jack-Lowden-left-dead-spy-drama.html"
-        },
-        {
-          "name": "Michael McElhatton",
-          "role": null,
-          "status": "confirmed",
-          "source_url": "https://www.iftn.ie/news/locationsnews/?act1=record&aid=73&force=1&only=1&rid=4297479&tpl=archnews"
-        }
-      ],
-      "summary": "Apple confirmed S8 was shooting in London on 16 Nov. Spotters had a Range Rover crash at Wembley Stadium around 19–22 Nov, and 'PIC' signs at Russell Square earlier. One unverified Reddit comment says the director posted a wrap around 22 Nov, so it's probably done. Update: a spotter linked the director's Instagram post saying S8 wrapped on Sun 22 Nov, so it's now marked wrapped.",
-      "dates": {
-        "first_seen": "2026-10-31",
-        "last_seen": "2026-11-22",
-        "expected": []
-      },
-      "locations": [
-        {
-          "name": "Wembley Stadium (under the stairs)",
-          "borough": "Brent",
-          "lat": 51.55607,
-          "lng": -0.2796,
-          "kind": "set",
-          "date": "2026-11-21",
-          "note": "Glass panels built under the stairs; Range Rover crash filmed over several days.",
-          "approx": false
-        },
-        {
-          "name": "Russell Square",
-          "borough": "Camden",
-          "lat": 51.52305,
-          "lng": -0.12425,
-          "kind": "signage",
-          "date": "2026-11-08",
-          "note": "'PIC' picture-car signs + filming notice.",
-          "approx": false
-        },
-        {
-          "name": "Walthamstow High Street (rooftops)",
-          "borough": "Waltham Forest",
-          "lat": 51.58477,
-          "lng": -0.02017,
-          "kind": "set",
-          "date": "2026-10-31",
-          "note": "Lowden & Cooke rooftop scenes (Mail on Sunday footage). Earlier sighting.",
-          "approx": true
-        }
-      ],
-      "signage": [
-        {
-          "text": "PIC",
-          "colour": "picture-car signs",
-          "where": "Russell Square",
-          "date": "2026-11-08",
-          "source": "Reddit"
-        }
-      ],
-      "parking_notes": "",
-      "references": [
-        {
-          "title": "Major filming outside Wembley stadium",
-          "publisher": "r/whatsfilminginlondon",
-          "date": "2026-11-21",
-          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1y1zpnj/major_filming_outside_wembley_stadium/"
-        },
-        {
-          "title": "Russell Square ('Pic is Piccadilly, the working title for Slow Horses')",
-          "publisher": "r/whatsfilminginlondon",
-          "date": "2026-11-08",
-          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1xqzcxs/russell_square/"
-        },
-        {
-          "title": "'Slow Horses' renewed for Seasons 9 and 10",
-          "publisher": "Variety",
-          "date": "2026-11-16",
-          "url": "https://variety.com/2026/tv/global/slow-horses-more-seasons-jack-lowden-1236948628/"
-        },
-        {
-          "title": "Jack Lowden filming Slow Horses on Walthamstow High Street",
-          "publisher": "Daily Mail",
-          "date": "2026-10-31",
-          "url": "https://www.dailymail.com/news/article-16255227/Slow-Horses-Jack-Lowden-left-dead-spy-drama.html"
-        },
-        {
-          "title": "Canada Water thread (comment: 'director posted that they wrapped yesterday')",
-          "publisher": "r/whatsfilminginlondon",
-          "date": "2026-11-22",
-          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1y1tqj4/filming_canada_water_update/"
-        },
-        {
-          "title": "Spotter links the S8 director's Instagram post saying they wrapped on Sunday 22 Nov",
-          "publisher": "r/whatsfilminginlondon",
-          "date": "2026-11-23",
-          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1y15g7k/filming_in_canada_water/"
-        },
-        {
-          "title": "Comment: 'PIC for slow horses s8 only and they wrapped filming on Sunday. Previous code was EMB' (u/Katekatrinkate)",
-          "publisher": "r/whatsfilminginlondon",
-          "date": "2026-11-25",
-          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1y52t4k/identifying_the_set_a_list_of_known_production/"
-        }
-      ],
-      "crew": [
-        {
-          "name": "Adam Randall",
-          "role": "Director",
-          "status": "confirmed",
-          "source_url": "https://www.iftn.ie/news/locationsnews/?act1=record&aid=73&force=1&only=1&rid=4297479&tpl=archnews"
-        },
-        {
-          "name": "Eben Bolter",
-          "role": "Director of photography",
-          "status": "confirmed",
-          "source_url": "https://www.fdtimes.com/2026/10/26/slow-horses/"
-        },
-        {
-          "name": "Ben Vanstone",
-          "role": "Writer / EP",
-          "status": "confirmed",
-          "source_url": "https://www.iftn.ie/news/locationsnews/?act1=record&aid=73&force=1&only=1&rid=4297479&tpl=archnews"
-        }
-      ],
-      "typical_hours": {
-        "start": "08:00",
-        "end": "18:00",
-        "basis": "estimate",
-        "note": "DoP Eben Bolter (Oct): in London they take Fridays and Saturdays off and shoot Sundays. Hours are an estimate.",
-        "source_url": "https://www.fdtimes.com/2026/10/26/slow-horses/",
-        "days_off": [
-          "Fri",
-          "Sat"
-        ]
-      },
-      "images": [
-        {
-          "thumb": "https://preview.redd.it/urab40fhiz2i1.jpeg?width=640&crop=smart&auto=webp&s=6eb62981ef2bffbb5d35caa159ff780df29a9925",
-          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1y1zpnj/major_filming_outside_wembley_stadium/",
-          "credit": "u/ArcticBlitz919",
-          "platform": "reddit",
-          "date": "2026-11-21",
-          "caption": "Wembley crash set, 21 Nov",
-          "large": false
-        },
-        {
-          "thumb": "https://preview.redd.it/h5mvrzehiz2i1.jpeg?width=640&crop=smart&auto=webp&s=8a7ce920dd2c4222bc3ee1ed988ae90f3573ccd0",
-          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1y1zpnj/major_filming_outside_wembley_stadium/",
-          "credit": "u/ArcticBlitz919",
-          "platform": "reddit",
-          "date": "2026-11-21",
-          "caption": "Major filming outside Wembley stadium.",
-          "large": false
-        }
-      ]
     },
     {
       "id": "mosquito",
@@ -1943,133 +1938,6 @@
         "note": "Typical London location day: crew call ~07:00, shooting ~08:00–18:00. Unit bases are busiest early morning."
       },
       "images": []
-    },
-    {
-      "id": "unknown-canada-water",
-      "title": "UNIDENTIFIED – big shoot at Dock Shed, Canada Water",
-      "working_title": null,
-      "codenames": [],
-      "company": "unknown",
-      "type": "unknown",
-      "status": "wrapped",
-      "confidence": "low",
-      "cast": [],
-      "summary": "Big indoor office set with video village, 20–23 Nov. Extras arrived in corporate clothes (plus one violinist). Catering, parking and cast trailers were in the empty lot behind Tesco, with pink and luminous-yellow BASE/LOC signs, codes not recorded. Spotters guessed Batman (a GCPD car was asked about), but nothing confirms it. It loaded out on 23 Nov.",
-      "dates": {
-        "first_seen": "2026-11-20",
-        "last_seen": "2026-11-23",
-        "expected": []
-      },
-      "locations": [
-        {
-          "name": "Dock Shed, Deal Porters Way",
-          "borough": "Southwark",
-          "lat": 51.49614,
-          "lng": -0.04978,
-          "kind": "set",
-          "date": "2026-11-21",
-          "note": "Interior office set.",
-          "approx": false
-        },
-        {
-          "name": "Empty lot behind Tesco Canada Water",
-          "borough": "Southwark",
-          "lat": 51.4975,
-          "lng": -0.051,
-          "kind": "unit_base",
-          "date": "2026-11-21",
-          "note": "Catering, parking, cast trailers.",
-          "approx": true
-        }
-      ],
-      "signage": [
-        {
-          "text": "BASE / LOC (codes unrecorded)",
-          "colour": "pink + luminous yellow",
-          "where": "roads by Dock Shed",
-          "date": "2026-11-21",
-          "source": "Reddit"
-        }
-      ],
-      "parking_notes": "",
-      "references": [
-        {
-          "title": "Filming Canada Water Update",
-          "publisher": "r/whatsfilminginlondon",
-          "date": "2026-11-21",
-          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1y1tqj4/filming_canada_water_update/"
-        },
-        {
-          "title": "Filming in Canada Water",
-          "publisher": "r/whatsfilminginlondon",
-          "date": "2026-11-20",
-          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1y15g7k/filming_in_canada_water/"
-        }
-      ],
-      "crew": [],
-      "cast_note": "Unknown production, so cast and crew are unknown.",
-      "typical_hours": {
-        "start": "08:00",
-        "end": "18:00",
-        "basis": "estimate",
-        "note": "Typical London location day: crew call ~07:00, shooting ~08:00–18:00. Unit bases are busiest early morning."
-      },
-      "images": [
-        {
-          "thumb": "https://preview.redd.it/qnqbvbp6yx2i1.jpeg?width=640&crop=smart&auto=webp&s=7760657e92aa71d825979397fb84a2ceebab9337",
-          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1y1tqj4/filming_canada_water_update/",
-          "credit": "u/AcanthisittaPretty13",
-          "platform": "reddit",
-          "date": "2026-11-21",
-          "caption": "Dock Shed, 21 Nov",
-          "large": false
-        },
-        {
-          "thumb": "https://preview.redd.it/iiw6xbp6yx2i1.jpeg?width=640&crop=smart&auto=webp&s=98de4d4019d13c0e529bcc08147a398788ec4427",
-          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1y1tqj4/filming_canada_water_update/",
-          "credit": "u/AcanthisittaPretty13",
-          "platform": "reddit",
-          "date": "2026-11-21",
-          "caption": "Filming Canada Water Update",
-          "large": false
-        },
-        {
-          "thumb": "https://preview.redd.it/vwsxdcp6yx2i1.jpeg?width=640&crop=smart&auto=webp&s=fa0b3883cd8da90d257feb2b51da97d8d4b816fa",
-          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1y1tqj4/filming_canada_water_update/",
-          "credit": "u/AcanthisittaPretty13",
-          "platform": "reddit",
-          "date": "2026-11-21",
-          "caption": "Filming Canada Water Update",
-          "large": false
-        },
-        {
-          "thumb": "https://preview.redd.it/5ruoox4gp53i1.jpeg?width=3024&format=pjpg&auto=webp&s=021375071aae20286058e81257acb08773b03024",
-          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1y1tqj4/filming_canada_water_update/19t0pue2lhkgz/",
-          "credit": "u/AcanthisittaPretty13",
-          "platform": "reddit (comment)",
-          "date": "2026-11-22",
-          "caption": "Oh really! I spotted that they have catering, parking and cast trailers in tge empty lot b",
-          "large": true
-        },
-        {
-          "thumb": "https://preview.redd.it/g91fkbxez63i1.jpeg?width=4284&format=pjpg&auto=webp&s=912d83191aef234badefdfec6e0bdcfb8c9d157f",
-          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1y1tqj4/filming_canada_water_update/19t11g5hfdo83/",
-          "credit": "u/AcanthisittaPretty13",
-          "platform": "reddit (comment)",
-          "date": "2026-11-22",
-          "caption": "No - its all in an enclosed private barricaded area- with security at the gate. The cars a",
-          "large": true
-        },
-        {
-          "thumb": "https://preview.redd.it/ikbdcd7wz63i1.jpeg?width=4284&format=pjpg&auto=webp&s=bffd1638482d08daccc4000caca152f3b7734db6",
-          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1y1tqj4/filming_canada_water_update/19t11gf5n83j8/",
-          "credit": "u/AcanthisittaPretty13",
-          "platform": "reddit (comment)",
-          "date": "2026-11-22",
-          "caption": "Comment photo",
-          "large": true
-        }
-      ]
     },
     {
       "id": "unknown-apple-clerkenwell",
