@@ -1,20 +1,20 @@
 {
   "app": "Now Filming in London",
-  "last_updated": "2026-12-14T08:06:49Z",
-  "previous_update": "2026-12-11T08:11:41Z",
+  "last_updated": "2026-12-15T08:12:17Z",
+  "previous_update": "2026-12-14T08:06:49Z",
   "notes": "Only real, sourced sightings. 'approx' pins are placed at the nearest named place when the exact street wasn't published. Confidence: high = trade/official or multiple dated sources; medium = single press source or strong signage match; low = unidentified spotter report.",
   "sources_checked": [
     {
       "name": "Reddit r/whatsfilminginlondon (.json via fetch)",
-      "status": "worked; 1 new post since 11 Dec (Red Lion Square/Conway Hall, 11–12 Dec, top-hat signs)"
+      "status": "worked; no new posts or comments since 14 Dec"
     },
     {
       "name": "Reddit r/london, r/LondonSocialClub, r/CasualUK",
-      "status": "search timed out; checked /new listings instead; no filming sightings"
+      "status": "worked; no filming posts this week"
     },
     {
       "name": "X public search",
-      "status": "worked; noise only (security ads, trivia); no dated, located sightings"
+      "status": "worked; mostly noise. Joe Russo (via Variety) says Avengers: Secret Wars starts filming in London in about 3 weeks (not added yet)"
     },
     {
       "name": "Facebook groups",
@@ -22,14 +22,72 @@
     },
     {
       "name": "Local news / parking notices",
-      "status": "worked; no new located filming stories over the weekend"
+      "status": "worked; Putney.news story on the 14 Dec boat shoot under Putney Bridge. Camden suspension lists don't say what they're for"
     },
     {
-      "name": "Trade (Hartswood/Radio Times 9 Dec, Screen Daily 8 Dec, Film London December)",
-      "status": "worked; In Contempt (ITV) confirmed filming in London, no locations; Day 1s still only reported"
+      "name": "Trade / Film London",
+      "status": "Film London December round-up: MobLand S3 locations (Valentines Mansion, Uphill Road); Day 1s reported starting in December"
     }
   ],
   "shoots": [
+    {
+      "id": "unknown-putney-bridge-boat",
+      "title": "UNIDENTIFIED – boat shoot under Putney Bridge (possibly MobLand)",
+      "working_title": null,
+      "codenames": [],
+      "company": "unknown",
+      "type": "unknown",
+      "status": "recent",
+      "confidence": "low",
+      "cast": [],
+      "crew": [],
+      "summary": "On Mon 14 Dec, from about 10:30, a crew filmed on the Golden Flame party boat (usually hired out from Temple Pier), making run after run under Putney Bridge with a camera rig and boom on the back deck and a small Christmas tree on the bow. The unit base took over Putney Embankment by the pier and the Star and Garter, with Future Film Logistics trucks, a Crafty Boys catering van and a Helicopter Girls drone van. Putney.news suggests MobLand Series 3, which is shooting in London this month, but nobody has confirmed it. Naughty, a Christmas film, is also shooting in London.",
+      "cast_note": "Unknown. Putney.news suggests MobLand (Tom Hardy, Helen Mirren), but it's unconfirmed.",
+      "dates": {
+        "first_seen": "2026-12-14",
+        "last_seen": "2026-12-14",
+        "expected": []
+      },
+      "locations": [
+        {
+          "name": "Putney Bridge / the Thames (filming from the Golden Flame boat)",
+          "borough": "Wandsworth / Hammersmith & Fulham",
+          "lat": 51.4683,
+          "lng": -0.20879,
+          "kind": "set",
+          "date": "2026-12-14",
+          "approx": false,
+          "note": "Boat runs under the bridge from about 10:30 on Mon 14 Dec."
+        },
+        {
+          "name": "Putney Embankment by the Star and Garter (unit base)",
+          "borough": "Wandsworth",
+          "lat": 51.46714,
+          "lng": -0.21654,
+          "kind": "unit_base",
+          "date": "2026-12-14",
+          "approx": false,
+          "note": "Trucks (Future Film Logistics), a catering van and a drone-company van."
+        }
+      ],
+      "signage": [],
+      "parking_notes": "",
+      "typical_hours": {
+        "start": "08:00",
+        "end": "18:00",
+        "basis": "estimate",
+        "note": "Typical London location day: crew call ~07:00, shooting ~08:00–18:00. Unit bases are busiest early morning."
+      },
+      "references": [
+        {
+          "title": "Gangsters on the Thames? A mystery shoot under Putney Bridge may be the new MobLand series",
+          "publisher": "Putney.news",
+          "date": "2026-12-15",
+          "url": "https://putney.news/2026/12/15/gangsters-on-the-thames-a-mystery-shoot-under-putney-bridge-may-be-the-new-mobland-series/"
+        }
+      ],
+      "images": []
+    },
     {
       "id": "in-contempt",
       "title": "In Contempt",
@@ -1182,7 +1240,7 @@
           "source_url": "https://deadline.com/2026/12/mobland-casts-gangs-of-london-orli-shuka-1237243971/"
         }
       ],
-      "summary": "Series 3 started shooting in London around 20 Nov. Tom Hardy was photographed on set in London on Tue 24 Nov (TMZ/Page Six; street not given). On 26 Nov a big production with a chase scene was set up around Chapel Market, Angel; several Reddit commenters identified it as MobLand and said they saw Tom Hardy there, one spotted Paddy Considine (Kevin Harrigan) and another saw a sign reading 'Raven Peak'. The News (citing The Sun) reports Stanley Tucci and Zlatan Ibrahimovic have joined Series 3. Since then: filming at the old Whitechapel Bell Foundry on Plumbers Row (28 Nov–3 Dec, per Reddit spotters) and on Newington Green on 30 Nov (X). Film London says it's filming in London throughout December. On Mon 7 Dec the unit dressed Clipstone St in Fitzrovia as a snowy Boston street at Christmas, with Boston fire trucks and police cars. The residents' letter named Raven Peak Productions and warned of a fireball and drones.",
+      "summary": "Series 3 started shooting in London around 20 Nov. Tom Hardy was photographed on set in London on Tue 24 Nov (TMZ/Page Six; street not given). On 26 Nov a big production with a chase scene was set up around Chapel Market, Angel; several Reddit commenters identified it as MobLand and said they saw Tom Hardy there, one spotted Paddy Considine (Kevin Harrigan) and another saw a sign reading 'Raven Peak'. The News (citing The Sun) reports Stanley Tucci and Zlatan Ibrahimovic have joined Series 3. Since then: filming at the old Whitechapel Bell Foundry on Plumbers Row (28 Nov–3 Dec, per Reddit spotters) and on Newington Green on 30 Nov (X). Film London says it's filming in London throughout December. On Mon 7 Dec the unit dressed Clipstone St in Fitzrovia as a snowy Boston street at Christmas, with Boston fire trucks and police cars. The residents' letter named Raven Peak Productions and warned of a fireball and drones. Film London's December round-up names Valentines Mansion in Redbridge (as a retirement home) and Uphill Road in Barnet (a hero house) as Series 3 locations. On Mon 14 Dec Putney.news linked a boat shoot under Putney Bridge to MobLand, unconfirmed (listed separately as UNIDENTIFIED).",
       "dates": {
         "first_seen": "2026-11-20",
         "last_seen": "2026-12-09",
@@ -1269,6 +1327,26 @@
           "date": "2026-12-09",
           "approx": true,
           "note": "An X user posted two clips captioned 'MOBLAND filming in Neasden' on the evening of 9 Dec. It's a single unofficial report, and no street was named."
+        },
+        {
+          "name": "Valentines Mansion, Redbridge (doubling as a retirement home)",
+          "borough": "Redbridge",
+          "lat": 51.57213,
+          "lng": 0.06641,
+          "kind": "set",
+          "date": "2026-12",
+          "approx": false,
+          "note": "Named by Film London's December round-up as a Series 3 location; exact dates not given."
+        },
+        {
+          "name": "Uphill Road, Mill Hill (a hero house)",
+          "borough": "Barnet",
+          "lat": 51.61994,
+          "lng": -0.24832,
+          "kind": "set",
+          "date": "2026-12",
+          "approx": true,
+          "note": "Film London says one of the hero houses was on Uphill Road; house number not given."
         }
       ],
       "signage": [
@@ -1400,6 +1478,12 @@
           "publisher": "@jamrockfcvets on X",
           "date": "2026-12-09",
           "url": "https://x.com/jamrockfcvets/status/2130758837514670316"
+        },
+        {
+          "title": "What's On Screen and Filming: December 2026",
+          "publisher": "Film London",
+          "date": "2026-12",
+          "url": "https://filmlondon.org.uk/latest/whats-on-screen-and-filming-december-2026"
         }
       ],
       "crew": [
