@@ -1,20 +1,20 @@
 {
   "app": "Now Filming in London",
-  "last_updated": "2026-12-15T08:12:17Z",
-  "previous_update": "2026-12-14T08:06:49Z",
+  "last_updated": "2026-12-16T08:06:20Z",
+  "previous_update": "2026-12-15T08:12:17Z",
   "notes": "Only real, sourced sightings. 'approx' pins are placed at the nearest named place when the exact street wasn't published. Confidence: high = trade/official or multiple dated sources; medium = single press source or strong signage match; low = unidentified spotter report.",
   "sources_checked": [
     {
       "name": "Reddit r/whatsfilminginlondon (.json via fetch)",
-      "status": "worked; no new posts or comments since 14 Dec"
+      "status": "worked; no new posts or comments since 14 Dec (newest post 12 Dec)"
     },
     {
       "name": "Reddit r/london, r/LondonSocialClub, r/CasualUK",
-      "status": "worked; no filming posts this week"
+      "status": "search fetches timed out today"
     },
     {
       "name": "X public search",
-      "status": "worked; mostly noise. Joe Russo (via Variety) says Avengers: Secret Wars starts filming in London in about 3 weeks (not added yet)"
+      "status": "worked; Max and the Moroi shoot announcement (@CineDump); fan post says Agnez Mo filming C.L.A.Y. in London (no location); Avengers: Secret Wars still ~3 weeks off"
     },
     {
       "name": "Facebook groups",
@@ -22,14 +22,114 @@
     },
     {
       "name": "Local news / parking notices",
-      "status": "worked; Putney.news story on the 14 Dec boat shoot under Putney Bridge. Camden suspension lists don't say what they're for"
+      "status": "nothing new beyond Putney.news (15 Dec) boat-shoot story"
     },
     {
       "name": "Trade / Film London",
-      "status": "Film London December round-up: MobLand S3 locations (Valentines Mansion, Uphill Road); Day 1s reported starting in December"
+      "status": "My Bloody Reviews and Love Horror: Max and the Moroi began shooting 14 Dec in London and Transylvania"
     }
   ],
   "shoots": [
+    {
+      "id": "max-and-the-moroi",
+      "title": "Max and the Moroi",
+      "working_title": null,
+      "codenames": [],
+      "company": "Amber Eye Films / Snow Flow Films",
+      "type": "film",
+      "status": "filming",
+      "confidence": "medium",
+      "cast": [
+        {
+          "name": "Isaac Albert",
+          "role": "Max",
+          "status": "confirmed",
+          "source_url": "https://mybloodyreviews.com/jewish-vampire-movie-max-the-moroi-commences-shooting/"
+        },
+        {
+          "name": "Helen Stern",
+          "role": "Michelle",
+          "status": "confirmed",
+          "source_url": "https://mybloodyreviews.com/jewish-vampire-movie-max-the-moroi-commences-shooting/"
+        },
+        {
+          "name": "Maia Morgenstern",
+          "role": "Raina",
+          "status": "confirmed",
+          "source_url": "https://mybloodyreviews.com/jewish-vampire-movie-max-the-moroi-commences-shooting/"
+        }
+      ],
+      "crew": [
+        {
+          "name": "Aaron Kostick",
+          "role": "Writer / director",
+          "status": "confirmed",
+          "source_url": "https://lovehorror.co.uk/horror-news/101881/max-and-the-moroi-sends-a-teenage-monster-fan-into-dracula-country/"
+        },
+        {
+          "name": "Angela Gourley",
+          "role": "Producer",
+          "status": "confirmed",
+          "source_url": "https://lovehorror.co.uk/horror-news/101881/max-and-the-moroi-sends-a-teenage-monster-fan-into-dracula-country/"
+        },
+        {
+          "name": "Miguel Ángel Viñas",
+          "role": "Director of photography",
+          "status": "confirmed",
+          "source_url": "https://lovehorror.co.uk/horror-news/101881/max-and-the-moroi-sends-a-teenage-monster-fan-into-dracula-country/"
+        }
+      ],
+      "summary": "Jewish vampire mystery, Aaron Kostick's feature debut. Shooting started 14 Dec for four weeks across London and Transylvania, at 'iconic Dracula locations'. London locations not yet published.",
+      "cast_note": "",
+      "dates": {
+        "first_seen": "2026-12-14",
+        "last_seen": "2026-12-15",
+        "expected": [
+          "four weeks from 14 Dec"
+        ]
+      },
+      "locations": [
+        {
+          "name": "London (exact locations not published)",
+          "borough": "unknown",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "kind": "set",
+          "date": "2026-12-14",
+          "approx": true,
+          "note": "Placeholder pin: press says London 'Dracula' locations, none named yet."
+        }
+      ],
+      "signage": [],
+      "parking_notes": "",
+      "references": [
+        {
+          "title": "Jewish Vampire movie MAX & THE MOROI commences shooting",
+          "publisher": "My Bloody Reviews",
+          "date": "2026-12-15",
+          "url": "https://mybloodyreviews.com/jewish-vampire-movie-max-the-moroi-commences-shooting/"
+        },
+        {
+          "title": "'Max and the Moroi' Sends a Teenage Monster Fan Into Dracula Country",
+          "publisher": "Love Horror",
+          "date": "2026-12-15",
+          "url": "https://lovehorror.co.uk/horror-news/101881/max-and-the-moroi-sends-a-teenage-monster-fan-into-dracula-country/"
+        },
+        {
+          "title": "Shoot announcement",
+          "publisher": "@CineDump on X",
+          "date": "2026-12-15",
+          "url": "https://x.com/CineDump/status/2132891833575538927"
+        }
+      ],
+      "typical_hours": {
+        "start": "08:00",
+        "end": "18:00",
+        "basis": "estimate",
+        "note": "Default estimate."
+      },
+      "images": []
+    },
     {
       "id": "unknown-putney-bridge-boat",
       "title": "UNIDENTIFIED – boat shoot under Putney Bridge (possibly MobLand)",
@@ -714,6 +814,12 @@
           "publisher": "r/whatsfilminginlondon",
           "date": "2026-12-09",
           "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1ygllqs/new_york_scene_filming_in_wembley_park/"
+        },
+        {
+          "title": "Agnez Mo spotted filming C.L.A.Y. in London (fan account; no location or date given)",
+          "publisher": "@AgnezMoVortex on X",
+          "date": "2026-12-16",
+          "url": "https://x.com/AgnezMoVortex/status/2133075790644523376"
         }
       ],
       "crew": [

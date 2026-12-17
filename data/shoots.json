@@ -1,20 +1,20 @@
 {
   "app": "Now Filming in London",
-  "last_updated": "2026-12-16T08:06:20Z",
-  "previous_update": "2026-12-15T08:12:17Z",
+  "last_updated": "2026-12-17T08:13:55Z",
+  "previous_update": "2026-12-16T08:06:20Z",
   "notes": "Only real, sourced sightings. 'approx' pins are placed at the nearest named place when the exact street wasn't published. Confidence: high = trade/official or multiple dated sources; medium = single press source or strong signage match; low = unidentified spotter report.",
   "sources_checked": [
     {
       "name": "Reddit r/whatsfilminginlondon (.json via fetch)",
-      "status": "worked; no new posts or comments since 14 Dec (newest post 12 Dec)"
+      "status": "worked; no new posts since 12 Dec"
     },
     {
       "name": "Reddit r/london, r/LondonSocialClub, r/CasualUK",
-      "status": "search fetches timed out today"
+      "status": "search fetches timed out again"
     },
     {
       "name": "X public search",
-      "status": "worked; Max and the Moroi shoot announcement (@CineDump); fan post says Agnez Mo filming C.L.A.Y. in London (no location); Avengers: Secret Wars still ~3 weeks off"
+      "status": "worked; Honeymoon/Funeral set photos from 15 Dec (no location); Agnez Mo and Emilio Sakraya on C.L.A.Y. (no location); Maya Jama shoot named as a Rimmel advert"
     },
     {
       "name": "Facebook groups",
@@ -22,14 +22,111 @@
     },
     {
       "name": "Local news / parking notices",
-      "status": "nothing new beyond Putney.news (15 Dec) boat-shoot story"
+      "status": "nothing new found"
     },
     {
       "name": "Trade / Film London",
-      "status": "My Bloody Reviews and Love Horror: Max and the Moroi began shooting 14 Dec in London and Transylvania"
+      "status": "Deadline and MovieWalks background for Honeymoon/Funeral; no new Screen Daily entries found"
     }
   ],
   "shoots": [
+    {
+      "id": "honeymoon-funeral",
+      "title": "Honeymoon/Funeral",
+      "working_title": null,
+      "codenames": [],
+      "company": "MRC / Fierce Baby",
+      "type": "film",
+      "status": "filming",
+      "confidence": "medium",
+      "cast": [
+        {
+          "name": "Rebecca Ferguson",
+          "role": null,
+          "status": "confirmed",
+          "source_url": "https://deadline.com/2026/09/rebecca-ferguson-greta-lee-cast-romance-honeymoon-funeral-1237066741/"
+        },
+        {
+          "name": "Greta Lee",
+          "role": null,
+          "status": "confirmed",
+          "source_url": "https://deadline.com/2026/09/rebecca-ferguson-greta-lee-cast-romance-honeymoon-funeral-1237066741/"
+        },
+        {
+          "name": "Carrie Coon",
+          "role": "Sarah",
+          "status": "reported",
+          "source_url": "https://www.moviewalks.com/news/rebecca-ferguson-and-greta-lee-kissed-at-horse-guards-parade-the-london-filming-locations-of-honeymoon-funeral~JsJUwshd/"
+        }
+      ],
+      "crew": [
+        {
+          "name": "Nahnatchka Khan",
+          "role": "director",
+          "status": "reported",
+          "source_url": "https://www.moviewalks.com/news/rebecca-ferguson-and-greta-lee-kissed-at-horse-guards-parade-the-london-filming-locations-of-honeymoon-funeral~JsJUwshd/"
+        },
+        {
+          "name": "Julia Bicknell",
+          "role": "writer",
+          "status": "reported",
+          "source_url": "https://www.moviewalks.com/news/rebecca-ferguson-and-greta-lee-kissed-at-horse-guards-parade-the-london-filming-locations-of-honeymoon-funeral~JsJUwshd/"
+        }
+      ],
+      "summary": "Nahnatchka Khan's romance with Rebecca Ferguson and Greta Lee (two women who meet on an LA–London flight). First set photos were the August kiss at Horse Guards Parade. Fan accounts on X posted set photos on 17 Dec saying the pair were 'filming in London' on 15 Dec. No location was given for that day, so it isn't pinned. MovieWalks had said the shoot would run through October.",
+      "dates": {
+        "first_seen": "2026-08",
+        "last_seen": "2026-12-15",
+        "expected": []
+      },
+      "locations": [
+        {
+          "name": "Horse Guards Parade, Westminster",
+          "borough": "Westminster",
+          "lat": 51.50476,
+          "lng": -0.12846,
+          "kind": "set",
+          "date": "2026-08",
+          "approx": true,
+          "note": "The August kiss scene by the railings of the archway through to Whitehall (MovieWalks). The 15 Dec location wasn't reported."
+        }
+      ],
+      "signage": [],
+      "parking_notes": "",
+      "typical_hours": {
+        "start": "08:00",
+        "end": "18:00",
+        "basis": "estimate",
+        "note": "Typical London location day: crew call ~07:00, shooting ~08:00–18:00."
+      },
+      "references": [
+        {
+          "title": "Rebecca Ferguson & Greta Lee confirmed for romance 'Honeymoon/Funeral'",
+          "publisher": "Deadline",
+          "date": "2026-09",
+          "url": "https://deadline.com/2026/09/rebecca-ferguson-greta-lee-cast-romance-honeymoon-funeral-1237066741/"
+        },
+        {
+          "title": "The London filming locations of Honeymoon/Funeral",
+          "publisher": "MovieWalks",
+          "date": "2026-10",
+          "url": "https://www.moviewalks.com/news/rebecca-ferguson-and-greta-lee-kissed-at-horse-guards-parade-the-london-filming-locations-of-honeymoon-funeral~JsJUwshd/"
+        },
+        {
+          "title": "Fan post: Rebecca Ferguson and Greta Lee filming in London on 15 December",
+          "publisher": "@ixangguk2 on X",
+          "date": "2026-12-17",
+          "url": "https://x.com/ixangguk2/status/2133436253794402698"
+        },
+        {
+          "title": "Fan post: Greta Lee and Rebecca Ferguson on the set of Honeymoon/Funeral",
+          "publisher": "@archivegreta on X",
+          "date": "2026-12-17",
+          "url": "https://x.com/archivegreta/status/2133467793735778755"
+        }
+      ],
+      "images": []
+    },
     {
       "id": "max-and-the-moroi",
       "title": "Max and the Moroi",
@@ -368,13 +465,13 @@
     },
     {
       "id": "unknown-maya-jama-chapel-market",
-      "title": "UNIDENTIFIED – Maya Jama mystery project at Chapel Market, Angel",
+      "title": "Rimmel London advert with Maya Jama, Chapel Market, Angel",
       "working_title": null,
       "codenames": [],
-      "company": "unknown",
+      "company": "Rimmel London (advert)",
       "type": "unknown",
       "status": "recent",
-      "confidence": "low",
+      "confidence": "medium",
       "cast": [
         {
           "name": "Maya Jama",
@@ -384,10 +481,10 @@
         }
       ],
       "crew": [],
-      "summary": "On Wednesday 9 Dec afternoon, Maya Jama was photographed with a film crew at Chapel Market, Angel, holding a phone to her ear while her makeup was touched up. The Standard, the Independent and London Now all call it a mystery project. No production title was published, and none of the reports link it to MobLand, which filmed at Chapel Market on 26 Nov.",
+      "summary": "Press first called it a mystery project. Agency photo captions and CelebMafia now say Maya Jama was filming a Rimmel London advert on 10 Dec, described as being in 'East London'. She had already been photographed with a crew on Chapel Market, Angel on Wed 9 Dec. It's a commercial, not a film or TV show, and nobody has linked it to MobLand, which filmed at Chapel Market on 26 Nov.",
       "dates": {
         "first_seen": "2026-12-09",
-        "last_seen": "2026-12-09",
+        "last_seen": "2026-12-10",
         "expected": []
       },
       "locations": [
@@ -428,6 +525,18 @@
           "publisher": "London Now",
           "date": "2026-12-10",
           "url": "https://www.london-now.co.uk/news/26805293.maya-jama-seen-filming-chapel-market-islington/"
+        },
+        {
+          "title": "Maya Jama filming a Rimmel campaign in London",
+          "publisher": "CelebMafia",
+          "date": "2026-12",
+          "url": "https://celebmafia.com/maya-jama-filming-a-rimmel-campaign-in-london-4750353/"
+        },
+        {
+          "title": "Maya Jama filming Rimmel campaign in London – December 10, 2026",
+          "publisher": "Celebs100",
+          "date": "2026-12-16",
+          "url": "https://t.co/Sb3xC5fYjM"
         }
       ],
       "images": []
@@ -712,6 +821,12 @@
           "role": null,
           "status": "reported",
           "source_url": "https://creepycatalog.com/nicolas-cage-was-photographed-filming-a-car-crash-scene-in-london-for-c-l-a-y-a-cyber-thriller-with-michael-sheen/"
+        },
+        {
+          "name": "Agnez Mo",
+          "role": null,
+          "status": "reported",
+          "source_url": "https://x.com/AgnezMoVortex/status/2133375636404396344"
         }
       ],
       "summary": "Nic Cage cyber-thriller ('Clowns Laughing At You'). Car-crash aftermath on hydraulic rigs at Union St / Great Suffolk St on 14 Nov; a SWAT raid at Lincoln's Inn on Sun 15 Nov; Cage photographed on a crash scene on 18 Nov.",
@@ -820,6 +935,12 @@
           "publisher": "@AgnezMoVortex on X",
           "date": "2026-12-16",
           "url": "https://x.com/AgnezMoVortex/status/2133075790644523376"
+        },
+        {
+          "title": "Fan post: Agnez Mo and Emilio Sakraya spotted filming C.L.A.Y. together in London (no location given)",
+          "publisher": "@AgnezMoVortex on X",
+          "date": "2026-12-17",
+          "url": "https://x.com/AgnezMoVortex/status/2133375636404396344"
         }
       ],
       "crew": [

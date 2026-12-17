@@ -1,13 +1,14 @@
 # 🎬 NOW FILMING IN LONDON — DAILY CALL SHEET
-**DAY:** WED 16 DEC 2026 · **UNITS ON THE BOARD:** 19 · **SHOOTING NOW:** 12
+**DAY:** THU 17 DEC 2026 · **UNITS ON THE BOARD:** 20 · **SHOOTING NOW:** 13
 
 Morning, Richard. Coffee's on the catering truck. Here's what moved overnight.
 
 ## 🆕 NEW ON THE CALL SHEET (1)
-- **Max and the Moroi** (FILM) — London (exact locations not published) · confidence MEDIUM
+- **Honeymoon/Funeral** (FILM) — Horse Guards Parade, Westminster · confidence MEDIUM
 
-## 🔁 SCHEDULE CHANGES (1)
-- **C.L.A.Y.** — +1 source(s)
+## 🔁 SCHEDULE CHANGES (2)
+- **Rimmel London advert with Maya Jama, Chapel Market, Angel** — confidence: low → medium; title: UNIDENTIFIED – Maya Jama mystery project at Chapel Market, Angel → Rimmel London advert with Maya Jama, Chapel Market, Angel; +2 source(s)
+- **C.L.A.Y.** — look out for: Agnez Mo; +1 source(s)
 
 ## 🟨 LAMPPOST ARROW OF THE DAY
 `Top-hat symbol (no code name) on department signs` (—) at On the trucks, Red Lion Square, 2026-12-12, for UNIDENTIFIED – stunt cars at Red Lion Square / Conway Hall, Holborn.
