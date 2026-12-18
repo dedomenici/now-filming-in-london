@@ -1,14 +1,11 @@
 # 🎬 NOW FILMING IN LONDON — DAILY CALL SHEET
-**DAY:** THU 17 DEC 2026 · **UNITS ON THE BOARD:** 20 · **SHOOTING NOW:** 13
+**DAY:** FRI 18 DEC 2026 · **UNITS ON THE BOARD:** 18 · **SHOOTING NOW:** 12
 
 Morning, Richard. Coffee's on the catering truck. Here's what moved overnight.
 
-## 🆕 NEW ON THE CALL SHEET (1)
-- **Honeymoon/Funeral** (FILM) — Horse Guards Parade, Westminster · confidence MEDIUM
-
-## 🔁 SCHEDULE CHANGES (2)
-- **Rimmel London advert with Maya Jama, Chapel Market, Angel** — confidence: low → medium; title: UNIDENTIFIED – Maya Jama mystery project at Chapel Market, Angel → Rimmel London advert with Maya Jama, Chapel Market, Angel; +2 source(s)
-- **C.L.A.Y.** — look out for: Agnez Mo; +1 source(s)
+## 🏁 THAT'S A WRAP / DROPPED (2)
+- ~~UNANNOUNCED Apple TV drama (reportedly 'Bailey', code BLY)~~
+- ~~UNIDENTIFIED – shoot outside the London Aquatics Centre, Olympic Park~~
 
 ## 🟨 LAMPPOST ARROW OF THE DAY
 `Top-hat symbol (no code name) on department signs` (—) at On the trucks, Red Lion Square, 2026-12-12, for UNIDENTIFIED – stunt cars at Red Lion Square / Conway Hall, Holborn.
