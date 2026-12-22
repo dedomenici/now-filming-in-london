@@ -1,12 +1,12 @@
 {
   "app": "Now Filming in London",
-  "last_updated": "2026-12-21T08:08:42Z",
-  "previous_update": "2026-12-18T08:10:28Z",
+  "last_updated": "2026-12-22T08:16:11Z",
+  "previous_update": "2026-12-21T08:08:42Z",
   "notes": "Only real, sourced sightings. 'approx' pins are placed at the nearest named place when the exact street wasn't published. Confidence: high = trade/official or multiple dated sources; medium = single press source or strong signage match; low = unidentified spotter report.",
   "sources_checked": [
     {
       "name": "Reddit r/whatsfilminginlondon (.json via fetch)",
-      "status": "worked; no new posts since 12 Dec"
+      "status": "worked; no new posts since 12 Dec (Red Lion Square still newest)"
     },
     {
       "name": "Reddit r/london, r/LondonSocialClub, r/CasualUK",
@@ -14,7 +14,7 @@
     },
     {
       "name": "X public search",
-      "status": "worked; Honeymoon/Funeral set photos from 15 Dec (no location); Agnez Mo and Emilio Sakraya on C.L.A.Y. (no location); Maya Jama shoot named as a Rimmel advert"
+      "status": "worked; no new located London street sightings since 19 Dec (only old-shoot trivia, promo posts, and Harry Potter S2 filming progress)"
     },
     {
       "name": "Facebook groups",
@@ -22,11 +22,11 @@
     },
     {
       "name": "Local news / parking notices",
-      "status": "nothing new found"
+      "status": "worked; Teddington Nub News (17 Dec) reported ADF unit base filling Upper Lodge car park in Bushy Park with C.L.A.Y. base signs"
     },
     {
       "name": "Trade / Film London",
-      "status": "Deadline and MovieWalks background for Honeymoon/Funeral; no new Screen Daily entries found"
+      "status": "Screen Daily UK shoots list checked (all listed London shoots still active); Collider (21 Dec) confirmed Harry Potter S2 is halfway through filming"
     }
   ],
   "shoots": [
@@ -847,10 +847,10 @@
           "source_url": "https://x.com/AgnezMoVortex/status/2133375636404396344"
         }
       ],
-      "summary": "Nic Cage cyber-thriller ('Clowns Laughing At You'). Car-crash aftermath on hydraulic rigs at Union St / Great Suffolk St on 14 Nov; a SWAT raid at Lincoln's Inn on Sun 15 Nov; Cage photographed on a crash scene on 18 Nov.",
+      "summary": "Nic Cage cyber-thriller ('Clowns Laughing At You'). Car-crash aftermath on hydraulic rigs at Union St / Great Suffolk St on 14 Nov; a SWAT raid at Lincoln's Inn on Sun 15 Nov; Cage photographed on a crash scene on 18 Nov; New York street set at Wembley Park on 9 Dec; and an ADF unit base filled Upper Lodge car park in Bushy Park, Teddington (reported 17 Dec) with base signs reading 'C.L.A.Y'.",
       "dates": {
         "first_seen": "2026-11-03",
-        "last_seen": "2026-12-09",
+        "last_seen": "2026-12-17",
         "expected": []
       },
       "locations": [
@@ -893,6 +893,16 @@
           "date": "2026-12-09",
           "approx": true,
           "note": "New York-dressed scene with an NYPD police car on 9 Dec. A spotter said the director's board read 'C.L.A.Y'; another commenter said security called it a commercial. Exact street not given."
+        },
+        {
+          "name": "Upper Lodge Car Park, Bushy Park, Teddington",
+          "borough": "Richmond upon Thames",
+          "lat": 51.41653,
+          "lng": -0.33982,
+          "kind": "unit_base",
+          "date": "2026-12-17",
+          "approx": true,
+          "note": "ADF technical vehicles filled Upper Lodge car park earlier in the week of 14 Dec (reported 17 Dec by Teddington Nub News). A local resident reported base signs reading 'C.L.A.Y' and speculated shooting might be nearby at Hampton Court."
         }
       ],
       "signage": [
@@ -902,6 +912,13 @@
           "where": "Union St / Blackfriars Rd",
           "date": "2026-11-14",
           "source": "Reddit"
+        },
+        {
+          "text": "C.L.A.Y",
+          "colour": "unknown",
+          "where": "Upper Lodge Car Park, Bushy Park, Teddington",
+          "date": "2026-12-17",
+          "source": "Teddington Nub News (local resident)"
         }
       ],
       "parking_notes": "Resident letter in Southwark named the film 'CLAY'.",
@@ -959,6 +976,12 @@
           "publisher": "@AgnezMoVortex on X",
           "date": "2026-12-17",
           "url": "https://x.com/AgnezMoVortex/status/2133375636404396344"
+        },
+        {
+          "title": "Bushy Park hosts mystery film crew as locals speculate on major production",
+          "publisher": "Teddington Nub News",
+          "date": "2026-12-17",
+          "url": "https://teddington.nub.news/news/local-news/mystery-filming-trucks-fill-car-park-in-bushy-park-318435"
         }
       ],
       "crew": [
@@ -1069,6 +1092,15 @@
           "platform": "reddit",
           "date": "2026-12-09",
           "caption": "NYPD car on the Wembley Park set"
+        },
+        {
+          "thumb": "https://nub-app-prod.eu-central-1.linodeobjects.com/808705/conversions/yrK8K7wuTM1LNGEgeYMnKsHO6rqWNE-metaSU1HXzcyMTYuSlBH--article.jpg",
+          "link": "https://teddington.nub.news/news/local-news/mystery-filming-trucks-fill-car-park-in-bushy-park-318435",
+          "credit": "Julie Hill via Teddington Nub News",
+          "platform": "local news",
+          "date": "2026-12-17",
+          "caption": "ADF film location vehicles filling Upper Lodge car park in Bushy Park, Teddington",
+          "large": false
         }
       ]
     },
@@ -2295,12 +2327,18 @@
           "role": null,
           "status": "confirmed",
           "source_url": "https://www.screendaily.com/news/2026-film-and-high-end-tv-productions-shooting-in-the-uk-and-ireland-latest-updates/5212395.article"
+        },
+        {
+          "name": "Paapa Essiedu",
+          "role": "Severus Snape",
+          "status": "confirmed",
+          "source_url": "https://collider.com/harry-potter-season-2-filming-update-paapa-essiedu-chamber-of-secrets/"
         }
       ],
-      "summary": "Studio-based at Leavesden, just outside London. Screen lists it as July 2025–ongoing; Project Casting says Season 2 is now shooting. Included as a nearby studio, not a street sighting.",
+      "summary": "Studio-based at Leavesden, just outside London. Screen Daily lists it as July 2025–ongoing; on 21 Dec 2026, Paapa Essiedu confirmed Season 2 (Chamber of Secrets) is already halfway through filming before Season 1 premieres on Christmas Day. Included as a nearby studio, not a street sighting.",
       "dates": {
         "first_seen": "2025-07",
-        "last_seen": "2026-11-24",
+        "last_seen": "2026-12-21",
         "expected": [
           "ongoing"
         ]
@@ -2331,6 +2369,12 @@
           "publisher": "Screen Daily",
           "date": "2026-12-04",
           "url": "https://www.screendaily.com/news/2026-film-and-high-end-tv-productions-shooting-in-the-uk-and-ireland-latest-updates/5212395.article"
+        },
+        {
+          "title": "HBO’s 'Harry Potter' Season 2 Officially Passes Huge Milestone Before Season 1 Premiere",
+          "publisher": "Collider",
+          "date": "2026-12-21",
+          "url": "https://collider.com/harry-potter-season-2-filming-update-paapa-essiedu-chamber-of-secrets/"
         }
       ],
       "crew": [
