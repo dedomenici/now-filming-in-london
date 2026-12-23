@@ -1,11 +1,13 @@
 # 🎬 NOW FILMING IN LONDON — DAILY CALL SHEET
-**DAY:** TUE 22 DEC 2026 · **UNITS ON THE BOARD:** 17 · **SHOOTING NOW:** 11
+**DAY:** WED 23 DEC 2026 · **UNITS ON THE BOARD:** 16 · **SHOOTING NOW:** 10
 
 Morning, Richard. Coffee's on the catering truck. Here's what moved overnight.
 
-## 🔁 SCHEDULE CHANGES (2)
-- **C.L.A.Y.** — new location: Upper Lodge Car Park, Bushy Park, Teddington (2026-12-17); new signage: C.L.A.Y; +1 spotter photo(s); +1 source(s)
-- **Harry Potter (HBO series, Season 2)** — look out for: Paapa Essiedu; +1 source(s)
+## 🔁 SCHEDULE CHANGES (1)
+- **Naughty** — status: filming → wrapped; +1 source(s)
+
+## 🏁 THAT'S A WRAP / DROPPED (1)
+- ~~UNIDENTIFIED – street shoot outside Victoria House, Bloomsbury Square~~
 
 ## 🟨 LAMPPOST ARROW OF THE DAY
 `C.L.A.Y` (unknown) at Upper Lodge Car Park, Bushy Park, Teddington, 2026-12-17, for C.L.A.Y..
