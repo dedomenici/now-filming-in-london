@@ -1,7 +1,7 @@
 {
   "app": "Now Filming in London",
-  "last_updated": "2026-12-24T08:10:28Z",
-  "previous_update": "2026-12-23T08:13:51Z",
+  "last_updated": "2026-12-25T08:11:07Z",
+  "previous_update": "2026-12-24T08:10:28Z",
   "notes": "Only real, sourced sightings. 'approx' pins are placed at the nearest named place when the exact street wasn't published. Confidence: high = trade/official or multiple dated sources; medium = single press source or strong signage match; low = unidentified spotter report.",
   "sources_checked": [
     {
@@ -558,63 +558,6 @@
         }
       ],
       "images": []
-    },
-    {
-      "id": "unknown-tabernacle-street",
-      "title": "UNIDENTIFIED – street set-up on Tabernacle Street, Shoreditch",
-      "working_title": null,
-      "codenames": [],
-      "company": "unknown",
-      "type": "unknown",
-      "status": "recent",
-      "confidence": "low",
-      "cast": [],
-      "crew": [],
-      "summary": "On the morning of Fri 4 Dec, a pavement on Tabernacle Street was fenced off with barriers, a gazebo and covered kit outside an office building. One commenter guessed MobLand (unverified). A 'BOC' label that was spotted belongs to the industrial gas supplier, not a production code.",
-      "cast_note": "Unknown. One commenter guessed MobLand (unverified).",
-      "dates": {
-        "first_seen": "2026-12-04",
-        "last_seen": "2026-12-04",
-        "expected": []
-      },
-      "locations": [
-        {
-          "name": "Tabernacle Street, Shoreditch",
-          "borough": "Islington / Hackney",
-          "lat": 51.52435,
-          "lng": -0.08613,
-          "kind": "set",
-          "date": "2026-12-04",
-          "approx": true,
-          "note": "Barriered-off pavement with a gazebo and kit under covers. Exact building not given."
-        }
-      ],
-      "signage": [],
-      "parking_notes": "",
-      "typical_hours": {
-        "start": "08:00",
-        "end": "18:00",
-        "basis": "estimate",
-        "note": "Typical London location day: crew call ~07:00, shooting ~08:00–18:00. Unit bases are busiest early morning."
-      },
-      "references": [
-        {
-          "title": "What are they filming in Shoreditch (tabernacle street)",
-          "publisher": "r/whatsfilminginlondon",
-          "date": "2026-12-04",
-          "url": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yck4xp/what_are_they_filming_in_shoreditch_tabernacle/"
-        }
-      ],
-      "images": [
-        {
-          "thumb": "https://preview.redd.it/no1401j5ji5i1.jpeg?width=640&crop=smart&auto=webp&s=1b1ddaba91692eb381cfc1bce2ab91edcd37a4a8",
-          "link": "https://www.reddit.com/r/whatsfilminginlondon/comments/1yck4xp/what_are_they_filming_in_shoreditch_tabernacle/",
-          "credit": "u/Subject-Grape on r/whatsfilminginlondon",
-          "platform": "reddit",
-          "date": "2026-12-04",
-          "caption": "Barriers and a gazebo on Tabernacle Street"
-        }
-      ]
     },
     {
       "id": "beatles-clover",
